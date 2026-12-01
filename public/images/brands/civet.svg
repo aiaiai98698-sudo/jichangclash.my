@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="灵猫网络 站内文字标识（非官方 Logo）">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101D30"/>
+      <stop offset="1" stop-color="#142C45"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="28%" cy="22%" r="80%">
+      <stop offset="0" stop-color="#BE123C" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#BE123C" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip"><rect width="256" height="256" rx="48"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="256" height="256" fill="url(#bg)"/>
+    <rect width="256" height="256" fill="url(#glow)"/>
+    <g><line x1="51.0" y1="128.0" x2="188.4" y2="107.1" stroke="#BE123C" stroke-opacity=".26" stroke-width="1"/><line x1="75.6" y1="80.7" x2="185.7" y2="148.0" stroke="#BE123C" stroke-opacity=".26" stroke-width="1"/><line x1="144.2" y1="76.8" x2="142.0" y2="172.2" stroke="#BE123C" stroke-opacity=".26" stroke-width="1"/><line x1="188.4" y1="107.1" x2="80.0" y2="171.3" stroke="#BE123C" stroke-opacity=".26" stroke-width="1"/><line x1="185.7" y1="148.0" x2="51.0" y2="128.0" stroke="#BE123C" stroke-opacity=".26" stroke-width="1"/><line x1="142.0" y1="172.2" x2="75.6" y2="80.7" stroke="#BE123C" stroke-opacity=".26" stroke-width="1"/><line x1="80.0" y1="171.3" x2="144.2" y2="76.8" stroke="#BE123C" stroke-opacity=".26" stroke-width="1"/><circle cx="51.0" cy="128.0" r="3.2" fill="#BE123C" fill-opacity="0.9"/><circle cx="75.6" cy="80.7" r="1.8" fill="#BE123C" fill-opacity="0.55"/><circle cx="144.2" cy="76.8" r="1.8" fill="#BE123C" fill-opacity="0.55"/><circle cx="188.4" cy="107.1" r="3.2" fill="#BE123C" fill-opacity="0.9"/><circle cx="185.7" cy="148.0" r="1.8" fill="#BE123C" fill-opacity="0.55"/><circle cx="142.0" cy="172.2" r="1.8" fill="#BE123C" fill-opacity="0.55"/><circle cx="80.0" cy="171.3" r="3.2" fill="#BE123C" fill-opacity="0.9"/></g>
+    <circle cx="128" cy="116" r="59" fill="none" stroke="#BE123C" stroke-opacity=".48" stroke-width="1.4"/>
+    <circle cx="128" cy="116" r="76" fill="none" stroke="#FFFFFF" stroke-opacity=".08" stroke-width="1"/>
+    <text x="128" y="142" text-anchor="middle" font-family="'Segoe UI','Microsoft YaHei',sans-serif" font-size="72" font-weight="700" fill="#F8FAFC">灵</text>
+    <text x="128" y="214" text-anchor="middle" font-family="'Segoe UI','Microsoft YaHei',sans-serif" font-size="11" letter-spacing="2" fill="#94A3B8">EDITORIAL MARK</text>
+    <rect x="18" y="18" width="7" height="7" rx="3.5" fill="#BE123C"/>
+    <text x="32" y="26" font-family="'Segoe UI',sans-serif" font-size="9" letter-spacing="1.6" fill="#CBD5E1">CLASH CONNECT</text>
+  </g>
+</svg>

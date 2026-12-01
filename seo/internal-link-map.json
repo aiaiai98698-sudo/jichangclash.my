@@ -1,0 +1,425 @@
+{
+  "updated": "2026-11-30",
+  "principle": "One search intent one authoritative page. Brand data on brand page, evaluation on review page, compatibility on compatibility hub.",
+  "edges": [
+    {
+      "from": "https://jichangclash.my/brands/guangsu",
+      "to": [
+        "https://jichangclash.my/reviews/guangsu",
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/twilight",
+        "https://jichangclash.my/brands/flycat",
+        "https://jichangclash.my/brands/breezenet"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/twilight",
+      "to": [
+        "https://jichangclash.my/reviews/twilight",
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/guangsu",
+        "https://jichangclash.my/brands/flycat",
+        "https://jichangclash.my/brands/xiaoming-cloud"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/flycat",
+      "to": [
+        "https://jichangclash.my/reviews/flycat",
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/guangsu",
+        "https://jichangclash.my/brands/twilight",
+        "https://jichangclash.my/brands/worryfree"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/breezenet",
+      "to": [
+        "https://jichangclash.my/reviews/breezenet",
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/guangsu",
+        "https://jichangclash.my/brands/twilight",
+        "https://jichangclash.my/brands/xiaoming-cloud"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/dalao",
+      "to": [
+        "https://jichangclash.my/reviews/dalao",
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/shandianshu",
+        "https://jichangclash.my/brands/yunjiexian",
+        "https://jichangclash.my/brands/liulian"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/xingdaomeng",
+      "to": [
+        "https://jichangclash.my/reviews/xingdaomeng",
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/guangsu",
+        "https://jichangclash.my/brands/twilight",
+        "https://jichangclash.my/brands/invisible"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/invisible",
+      "to": [
+        "https://jichangclash.my/reviews/invisible",
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/flycat",
+        "https://jichangclash.my/brands/sogo",
+        "https://jichangclash.my/brands/firefly"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/xiaoming-cloud",
+      "to": [
+        "https://jichangclash.my/reviews/xiaoming-cloud",
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/guangsu",
+        "https://jichangclash.my/brands/flycat",
+        "https://jichangclash.my/brands/breezenet"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/worryfree",
+      "to": [
+        "https://jichangclash.my/reviews/worryfree",
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/flycat",
+        "https://jichangclash.my/brands/invisible",
+        "https://jichangclash.my/brands/v2tu"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/v2tu",
+      "to": [
+        "https://jichangclash.my/reviews/v2tu",
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/guangsu",
+        "https://jichangclash.my/brands/breezenet",
+        "https://jichangclash.my/brands/xingdaomeng"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/firefly",
+      "to": [
+        "https://jichangclash.my/reviews/firefly",
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/invisible",
+        "https://jichangclash.my/brands/sogo",
+        "https://jichangclash.my/brands/shanyue"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/ermao",
+      "to": [
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/guangsu",
+        "https://jichangclash.my/brands/twilight",
+        "https://jichangclash.my/brands/civet"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/yuzhou",
+      "to": [
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/u1s1",
+        "https://jichangclash.my/brands/jilian",
+        "https://jichangclash.my/brands/kexin"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/u1s1",
+      "to": [
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/twilight",
+        "https://jichangclash.my/brands/guangsu",
+        "https://jichangclash.my/brands/sujie"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/civet",
+      "to": [
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/invisible",
+        "https://jichangclash.my/brands/sogo",
+        "https://jichangclash.my/brands/flycat"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/jilian",
+      "to": [
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/guangnianti",
+        "https://jichangclash.my/brands/kexin",
+        "https://jichangclash.my/brands/sujie"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/guangnianti",
+      "to": [
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/jilian",
+        "https://jichangclash.my/brands/kexin",
+        "https://jichangclash.my/brands/sujie"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/yifan",
+      "to": [
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/sujie",
+        "https://jichangclash.my/brands/kexin",
+        "https://jichangclash.my/brands/guangsu"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/sogo",
+      "to": [
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/invisible",
+        "https://jichangclash.my/brands/civet",
+        "https://jichangclash.my/brands/shanyue"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/kexin",
+      "to": [
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/sogo",
+        "https://jichangclash.my/brands/sujie",
+        "https://jichangclash.my/brands/jilian"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/sujie",
+      "to": [
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/kexin",
+        "https://jichangclash.my/brands/sogo",
+        "https://jichangclash.my/brands/yifan"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/shanyue",
+      "to": [
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/invisible",
+        "https://jichangclash.my/brands/sogo",
+        "https://jichangclash.my/brands/firefly"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/global",
+      "to": [
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/invisible",
+        "https://jichangclash.my/brands/shanyue",
+        "https://jichangclash.my/brands/sogo"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/shandianshu",
+      "to": [
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/dalao",
+        "https://jichangclash.my/brands/yunjiexian",
+        "https://jichangclash.my/brands/liulian"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/yunjiexian",
+      "to": [
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/dalao",
+        "https://jichangclash.my/brands/shandianshu",
+        "https://jichangclash.my/brands/liulian"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/liulian",
+      "to": [
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/dalao",
+        "https://jichangclash.my/brands/shandianshu",
+        "https://jichangclash.my/brands/yunjiexian"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/shenxing",
+      "to": [
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/dalao",
+        "https://jichangclash.my/brands/shandianshu",
+        "https://jichangclash.my/brands/guangnianti"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/huanqiuti",
+      "to": [
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/dalao",
+        "https://jichangclash.my/brands/shandianshu",
+        "https://jichangclash.my/brands/yunjiexian"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/tiziyun",
+      "to": [
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/guangnianti",
+        "https://jichangclash.my/brands/jilian",
+        "https://jichangclash.my/brands/kexin"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/lingdong",
+      "to": [
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/wavenet",
+        "https://jichangclash.my/brands/edgenova",
+        "https://jichangclash.my/brands/guangsu"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/wavenet",
+      "to": [
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/lingdong",
+        "https://jichangclash.my/brands/edgenova",
+        "https://jichangclash.my/brands/guangsu"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/brands/edgenova",
+      "to": [
+        "https://jichangclash.my/clients/compatibility",
+        "https://jichangclash.my/pricing/",
+        "https://jichangclash.my/brands/lingdong",
+        "https://jichangclash.my/brands/wavenet",
+        "https://jichangclash.my/brands/guangsu"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/reviews/guangsu",
+      "to": [
+        "https://jichangclash.my/brands/guangsu",
+        "https://jichangclash.my/tools/brand-compare?brands=guangsu",
+        "https://jichangclash.my/pricing/"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/reviews/twilight",
+      "to": [
+        "https://jichangclash.my/brands/twilight",
+        "https://jichangclash.my/tools/brand-compare?brands=twilight",
+        "https://jichangclash.my/pricing/"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/reviews/flycat",
+      "to": [
+        "https://jichangclash.my/brands/flycat",
+        "https://jichangclash.my/tools/brand-compare?brands=flycat",
+        "https://jichangclash.my/pricing/"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/reviews/breezenet",
+      "to": [
+        "https://jichangclash.my/brands/breezenet",
+        "https://jichangclash.my/tools/brand-compare?brands=breezenet",
+        "https://jichangclash.my/pricing/"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/reviews/dalao",
+      "to": [
+        "https://jichangclash.my/brands/dalao",
+        "https://jichangclash.my/tools/brand-compare?brands=dalao",
+        "https://jichangclash.my/pricing/"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/reviews/xingdaomeng",
+      "to": [
+        "https://jichangclash.my/brands/xingdaomeng",
+        "https://jichangclash.my/tools/brand-compare?brands=xingdaomeng",
+        "https://jichangclash.my/pricing/"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/reviews/invisible",
+      "to": [
+        "https://jichangclash.my/brands/invisible",
+        "https://jichangclash.my/tools/brand-compare?brands=invisible",
+        "https://jichangclash.my/pricing/"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/reviews/xiaoming-cloud",
+      "to": [
+        "https://jichangclash.my/brands/xiaoming-cloud",
+        "https://jichangclash.my/tools/brand-compare?brands=xiaoming-cloud",
+        "https://jichangclash.my/pricing/"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/reviews/worryfree",
+      "to": [
+        "https://jichangclash.my/brands/worryfree",
+        "https://jichangclash.my/tools/brand-compare?brands=worryfree",
+        "https://jichangclash.my/pricing/"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/reviews/v2tu",
+      "to": [
+        "https://jichangclash.my/brands/v2tu",
+        "https://jichangclash.my/tools/brand-compare?brands=v2tu",
+        "https://jichangclash.my/pricing/"
+      ]
+    },
+    {
+      "from": "https://jichangclash.my/reviews/firefly",
+      "to": [
+        "https://jichangclash.my/brands/firefly",
+        "https://jichangclash.my/tools/brand-compare?brands=firefly",
+        "https://jichangclash.my/pricing/"
+      ]
+    }
+  ]
+}

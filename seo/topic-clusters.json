@@ -1,0 +1,191 @@
+{
+  "updated": "2026-11-30",
+  "clusters": [
+    {
+      "id": "recommend",
+      "name": "机场推荐",
+      "hub": "/recommend/",
+      "pages": [
+        "/recommend/best",
+        "/recommend/clash",
+        "/recommend/value",
+        "/recommend/stable",
+        "/recommend/budget",
+        "/recommend/dedicated",
+        "/recommend/beginner",
+        "/recommend/free"
+      ],
+      "entities": [
+        "光速云",
+        "暮光加速",
+        "飞猫云",
+        "微风网络",
+        "大佬云",
+        "星岛梦",
+        "隐形人",
+        "小明 Cloud",
+        "无忧链接",
+        "唯兔云",
+        "Firefly"
+      ]
+    },
+    {
+      "id": "clients",
+      "name": "Clash 客户端",
+      "hub": "/clients/",
+      "pages": [
+        "/clients/compatibility",
+        "/clients/windows",
+        "/clients/android",
+        "/clients/ios",
+        "/clients/macos",
+        "/clients/linux",
+        "/clients/openwrt"
+      ],
+      "entities": [
+        "Clash Verge Rev",
+        "v2rayN",
+        "FlClash",
+        "Clash Nyanpasu",
+        "Hiddify",
+        "Karing",
+        "Clash Mi",
+        "Mihomo Party",
+        "v2rayNG",
+        "Clash Meta for Android",
+        "NekoBox for Android",
+        "sing-box",
+        "Shadowrocket",
+        "Stash",
+        "Quantumult X",
+        "Surge 5 / Surge Mac",
+        "Streisand",
+        "Potatso",
+        "OneClick",
+        "v2rayA",
+        "OpenClash",
+        "PassWall2",
+        "Nikki",
+        "HomeProxy"
+      ]
+    },
+    {
+      "id": "brands",
+      "name": "机场品牌数据库",
+      "hub": "/brands/",
+      "pages": [
+        "/brands/top",
+        "/brands/clash",
+        "/brands/custom-client",
+        "/brands/compare",
+        "/brands/history",
+        "/brands/unverified"
+      ],
+      "entities": [
+        "光速云",
+        "暮光加速",
+        "飞猫云",
+        "微风网络",
+        "大佬云",
+        "星岛梦",
+        "隐形人",
+        "小明 Cloud",
+        "无忧链接",
+        "唯兔云",
+        "Firefly",
+        "二猫云",
+        "宇宙云",
+        "U1S1",
+        "灵猫网络",
+        "极连云",
+        "光年梯",
+        "一翻云",
+        "SOGO云",
+        "可信云",
+        "速界",
+        "闪跃",
+        "全球云",
+        "闪电鼠",
+        "云界线",
+        "榴莲云",
+        "神行加速",
+        "环球梯",
+        "梯子云",
+        "灵动云",
+        "浪网",
+        "边缘节点 EdgeNova"
+      ]
+    },
+    {
+      "id": "pricing",
+      "name": "套餐价格",
+      "hub": "/pricing/",
+      "pages": [
+        "/pricing/monthly",
+        "/pricing/yearly",
+        "/pricing/onetime",
+        "/pricing/unlimited",
+        "/pricing/large",
+        "/pricing/coupons",
+        "/pricing/history"
+      ]
+    },
+    {
+      "id": "guides",
+      "name": "教程知识",
+      "hub": "/guides/",
+      "pages": [
+        "/guides/beginner",
+        "/guides/subscription",
+        "/guides/yaml",
+        "/guides/rules",
+        "/guides/tun",
+        "/guides/dns",
+        "/guides/ai-streaming",
+        "/guides/vpn-accelerator",
+        "/guides/router"
+      ]
+    },
+    {
+      "id": "lab",
+      "name": "网络实验室",
+      "hub": "/lab/",
+      "pages": [
+        "/lab/performance",
+        "/lab/availability",
+        "/lab/lines",
+        "/lab/methodology"
+      ]
+    },
+    {
+      "id": "support",
+      "name": "故障与风险",
+      "hub": "/support/",
+      "pages": [
+        "/support/diagnosis",
+        "/support/subscription-failure",
+        "/support/node-timeout",
+        "/support/dns",
+        "/support/risk",
+        "/support/refund",
+        "/support/alternatives"
+      ]
+    },
+    {
+      "id": "tools",
+      "name": "决策工具",
+      "hub": "/tools/",
+      "pages": [
+        "/tools/plan-finder",
+        "/tools/client-matcher",
+        "/tools/brand-compare",
+        "/tools/traffic-calculator",
+        "/tools/unlimited-cost",
+        "/tools/annual-cost",
+        "/tools/compatibility",
+        "/tools/budget",
+        "/tools/diagnosis"
+      ]
+    }
+  ]
+}

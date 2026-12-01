@@ -1,0 +1,1794 @@
+[
+  {
+    "brandId": "brand-guangsu",
+    "brandSlug": "guangsu",
+    "clientKey": "clash-verge-rev",
+    "status": "reported",
+    "sourceId": "SRC-002",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-guangsu",
+    "brandSlug": "guangsu",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-002",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-guangsu",
+    "brandSlug": "guangsu",
+    "clientKey": "shadowrocket",
+    "status": "reported",
+    "sourceId": "SRC-002",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-guangsu",
+    "brandSlug": "guangsu",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-002",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-guangsu",
+    "brandSlug": "guangsu",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-002",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-guangsu",
+    "brandSlug": "guangsu",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-002",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-guangsu",
+    "brandSlug": "guangsu",
+    "clientKey": "self",
+    "status": "reported",
+    "sourceId": "SRC-002",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-twilight",
+    "brandSlug": "twilight",
+    "clientKey": "clash-verge-rev",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-twilight",
+    "brandSlug": "twilight",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-twilight",
+    "brandSlug": "twilight",
+    "clientKey": "shadowrocket",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-twilight",
+    "brandSlug": "twilight",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-twilight",
+    "brandSlug": "twilight",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-twilight",
+    "brandSlug": "twilight",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-twilight",
+    "brandSlug": "twilight",
+    "clientKey": "self",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-flycat",
+    "brandSlug": "flycat",
+    "clientKey": "clash-verge-rev",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-flycat",
+    "brandSlug": "flycat",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-flycat",
+    "brandSlug": "flycat",
+    "clientKey": "shadowrocket",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-flycat",
+    "brandSlug": "flycat",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-flycat",
+    "brandSlug": "flycat",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-flycat",
+    "brandSlug": "flycat",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-flycat",
+    "brandSlug": "flycat",
+    "clientKey": "self",
+    "status": "reported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-breezenet",
+    "brandSlug": "breezenet",
+    "clientKey": "clash-verge-rev",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-breezenet",
+    "brandSlug": "breezenet",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-breezenet",
+    "brandSlug": "breezenet",
+    "clientKey": "shadowrocket",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-breezenet",
+    "brandSlug": "breezenet",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-breezenet",
+    "brandSlug": "breezenet",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-breezenet",
+    "brandSlug": "breezenet",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-breezenet",
+    "brandSlug": "breezenet",
+    "clientKey": "self",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-dalao",
+    "brandSlug": "dalao",
+    "clientKey": "clash-verge-rev",
+    "status": "conditional",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-dalao",
+    "brandSlug": "dalao",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-dalao",
+    "brandSlug": "dalao",
+    "clientKey": "shadowrocket",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-dalao",
+    "brandSlug": "dalao",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-dalao",
+    "brandSlug": "dalao",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-dalao",
+    "brandSlug": "dalao",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-dalao",
+    "brandSlug": "dalao",
+    "clientKey": "self",
+    "status": "reported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-xingdaomeng",
+    "brandSlug": "xingdaomeng",
+    "clientKey": "clash-verge-rev",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-xingdaomeng",
+    "brandSlug": "xingdaomeng",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-xingdaomeng",
+    "brandSlug": "xingdaomeng",
+    "clientKey": "shadowrocket",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-xingdaomeng",
+    "brandSlug": "xingdaomeng",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-xingdaomeng",
+    "brandSlug": "xingdaomeng",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-xingdaomeng",
+    "brandSlug": "xingdaomeng",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-xingdaomeng",
+    "brandSlug": "xingdaomeng",
+    "clientKey": "self",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-invisible",
+    "brandSlug": "invisible",
+    "clientKey": "clash-verge-rev",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-invisible",
+    "brandSlug": "invisible",
+    "clientKey": "flclash",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-invisible",
+    "brandSlug": "invisible",
+    "clientKey": "shadowrocket",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-invisible",
+    "brandSlug": "invisible",
+    "clientKey": "v2rayn",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-invisible",
+    "brandSlug": "invisible",
+    "clientKey": "stash",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-invisible",
+    "brandSlug": "invisible",
+    "clientKey": "sing-box",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-invisible",
+    "brandSlug": "invisible",
+    "clientKey": "self",
+    "status": "reported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-xiaoming-cloud",
+    "brandSlug": "xiaoming-cloud",
+    "clientKey": "clash-verge-rev",
+    "status": "reported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-xiaoming-cloud",
+    "brandSlug": "xiaoming-cloud",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-xiaoming-cloud",
+    "brandSlug": "xiaoming-cloud",
+    "clientKey": "shadowrocket",
+    "status": "reported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-xiaoming-cloud",
+    "brandSlug": "xiaoming-cloud",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-xiaoming-cloud",
+    "brandSlug": "xiaoming-cloud",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-xiaoming-cloud",
+    "brandSlug": "xiaoming-cloud",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-xiaoming-cloud",
+    "brandSlug": "xiaoming-cloud",
+    "clientKey": "self",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-worryfree",
+    "brandSlug": "worryfree",
+    "clientKey": "clash-verge-rev",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-worryfree",
+    "brandSlug": "worryfree",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-worryfree",
+    "brandSlug": "worryfree",
+    "clientKey": "shadowrocket",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-worryfree",
+    "brandSlug": "worryfree",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-worryfree",
+    "brandSlug": "worryfree",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-worryfree",
+    "brandSlug": "worryfree",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-worryfree",
+    "brandSlug": "worryfree",
+    "clientKey": "self",
+    "status": "reported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-v2tu",
+    "brandSlug": "v2tu",
+    "clientKey": "clash-verge-rev",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-v2tu",
+    "brandSlug": "v2tu",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-v2tu",
+    "brandSlug": "v2tu",
+    "clientKey": "shadowrocket",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-v2tu",
+    "brandSlug": "v2tu",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-v2tu",
+    "brandSlug": "v2tu",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-v2tu",
+    "brandSlug": "v2tu",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-v2tu",
+    "brandSlug": "v2tu",
+    "clientKey": "self",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-firefly",
+    "brandSlug": "firefly",
+    "clientKey": "clash-verge-rev",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-firefly",
+    "brandSlug": "firefly",
+    "clientKey": "flclash",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-firefly",
+    "brandSlug": "firefly",
+    "clientKey": "shadowrocket",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-firefly",
+    "brandSlug": "firefly",
+    "clientKey": "v2rayn",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-firefly",
+    "brandSlug": "firefly",
+    "clientKey": "stash",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-firefly",
+    "brandSlug": "firefly",
+    "clientKey": "sing-box",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-firefly",
+    "brandSlug": "firefly",
+    "clientKey": "self",
+    "status": "reported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-ermao",
+    "brandSlug": "ermao",
+    "clientKey": "clash-verge-rev",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-ermao",
+    "brandSlug": "ermao",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-ermao",
+    "brandSlug": "ermao",
+    "clientKey": "shadowrocket",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-ermao",
+    "brandSlug": "ermao",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-ermao",
+    "brandSlug": "ermao",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-ermao",
+    "brandSlug": "ermao",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-ermao",
+    "brandSlug": "ermao",
+    "clientKey": "self",
+    "status": "reported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-yuzhou",
+    "brandSlug": "yuzhou",
+    "clientKey": "clash-verge-rev",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-yuzhou",
+    "brandSlug": "yuzhou",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-yuzhou",
+    "brandSlug": "yuzhou",
+    "clientKey": "shadowrocket",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-yuzhou",
+    "brandSlug": "yuzhou",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-yuzhou",
+    "brandSlug": "yuzhou",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-yuzhou",
+    "brandSlug": "yuzhou",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-yuzhou",
+    "brandSlug": "yuzhou",
+    "clientKey": "self",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-u1s1",
+    "brandSlug": "u1s1",
+    "clientKey": "clash-verge-rev",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-u1s1",
+    "brandSlug": "u1s1",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-u1s1",
+    "brandSlug": "u1s1",
+    "clientKey": "shadowrocket",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-u1s1",
+    "brandSlug": "u1s1",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-u1s1",
+    "brandSlug": "u1s1",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-u1s1",
+    "brandSlug": "u1s1",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-u1s1",
+    "brandSlug": "u1s1",
+    "clientKey": "self",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-civet",
+    "brandSlug": "civet",
+    "clientKey": "clash-verge-rev",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-civet",
+    "brandSlug": "civet",
+    "clientKey": "flclash",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-civet",
+    "brandSlug": "civet",
+    "clientKey": "shadowrocket",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-civet",
+    "brandSlug": "civet",
+    "clientKey": "v2rayn",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-civet",
+    "brandSlug": "civet",
+    "clientKey": "stash",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-civet",
+    "brandSlug": "civet",
+    "clientKey": "sing-box",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-civet",
+    "brandSlug": "civet",
+    "clientKey": "self",
+    "status": "reported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-jilian",
+    "brandSlug": "jilian",
+    "clientKey": "clash-verge-rev",
+    "status": "conditional",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-jilian",
+    "brandSlug": "jilian",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-jilian",
+    "brandSlug": "jilian",
+    "clientKey": "shadowrocket",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-jilian",
+    "brandSlug": "jilian",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-jilian",
+    "brandSlug": "jilian",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-jilian",
+    "brandSlug": "jilian",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-jilian",
+    "brandSlug": "jilian",
+    "clientKey": "self",
+    "status": "reported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-guangnianti",
+    "brandSlug": "guangnianti",
+    "clientKey": "clash-verge-rev",
+    "status": "conditional",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-guangnianti",
+    "brandSlug": "guangnianti",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-guangnianti",
+    "brandSlug": "guangnianti",
+    "clientKey": "shadowrocket",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-guangnianti",
+    "brandSlug": "guangnianti",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-guangnianti",
+    "brandSlug": "guangnianti",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-guangnianti",
+    "brandSlug": "guangnianti",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-guangnianti",
+    "brandSlug": "guangnianti",
+    "clientKey": "self",
+    "status": "reported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-yifan",
+    "brandSlug": "yifan",
+    "clientKey": "clash-verge-rev",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-yifan",
+    "brandSlug": "yifan",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-yifan",
+    "brandSlug": "yifan",
+    "clientKey": "shadowrocket",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-yifan",
+    "brandSlug": "yifan",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-yifan",
+    "brandSlug": "yifan",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-yifan",
+    "brandSlug": "yifan",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-yifan",
+    "brandSlug": "yifan",
+    "clientKey": "self",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-sogo",
+    "brandSlug": "sogo",
+    "clientKey": "clash-verge-rev",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-sogo",
+    "brandSlug": "sogo",
+    "clientKey": "flclash",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-sogo",
+    "brandSlug": "sogo",
+    "clientKey": "shadowrocket",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-sogo",
+    "brandSlug": "sogo",
+    "clientKey": "v2rayn",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-sogo",
+    "brandSlug": "sogo",
+    "clientKey": "stash",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-sogo",
+    "brandSlug": "sogo",
+    "clientKey": "sing-box",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-sogo",
+    "brandSlug": "sogo",
+    "clientKey": "self",
+    "status": "reported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-kexin",
+    "brandSlug": "kexin",
+    "clientKey": "clash-verge-rev",
+    "status": "conditional",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-kexin",
+    "brandSlug": "kexin",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-kexin",
+    "brandSlug": "kexin",
+    "clientKey": "shadowrocket",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-kexin",
+    "brandSlug": "kexin",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-kexin",
+    "brandSlug": "kexin",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-kexin",
+    "brandSlug": "kexin",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-kexin",
+    "brandSlug": "kexin",
+    "clientKey": "self",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-sujie",
+    "brandSlug": "sujie",
+    "clientKey": "clash-verge-rev",
+    "status": "conditional",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-sujie",
+    "brandSlug": "sujie",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-sujie",
+    "brandSlug": "sujie",
+    "clientKey": "shadowrocket",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-sujie",
+    "brandSlug": "sujie",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-sujie",
+    "brandSlug": "sujie",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-sujie",
+    "brandSlug": "sujie",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-sujie",
+    "brandSlug": "sujie",
+    "clientKey": "self",
+    "status": "reported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-shanyue",
+    "brandSlug": "shanyue",
+    "clientKey": "clash-verge-rev",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-shanyue",
+    "brandSlug": "shanyue",
+    "clientKey": "flclash",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-shanyue",
+    "brandSlug": "shanyue",
+    "clientKey": "shadowrocket",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-shanyue",
+    "brandSlug": "shanyue",
+    "clientKey": "v2rayn",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-shanyue",
+    "brandSlug": "shanyue",
+    "clientKey": "stash",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-shanyue",
+    "brandSlug": "shanyue",
+    "clientKey": "sing-box",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-shanyue",
+    "brandSlug": "shanyue",
+    "clientKey": "self",
+    "status": "reported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-global",
+    "brandSlug": "global",
+    "clientKey": "clash-verge-rev",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-global",
+    "brandSlug": "global",
+    "clientKey": "flclash",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-global",
+    "brandSlug": "global",
+    "clientKey": "shadowrocket",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-global",
+    "brandSlug": "global",
+    "clientKey": "v2rayn",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-global",
+    "brandSlug": "global",
+    "clientKey": "stash",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-global",
+    "brandSlug": "global",
+    "clientKey": "sing-box",
+    "status": "unsupported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-global",
+    "brandSlug": "global",
+    "clientKey": "self",
+    "status": "reported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-shandianshu",
+    "brandSlug": "shandianshu",
+    "clientKey": "clash-verge-rev",
+    "status": "conditional",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-shandianshu",
+    "brandSlug": "shandianshu",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-shandianshu",
+    "brandSlug": "shandianshu",
+    "clientKey": "shadowrocket",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-shandianshu",
+    "brandSlug": "shandianshu",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-shandianshu",
+    "brandSlug": "shandianshu",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-shandianshu",
+    "brandSlug": "shandianshu",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-shandianshu",
+    "brandSlug": "shandianshu",
+    "clientKey": "self",
+    "status": "reported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-yunjiexian",
+    "brandSlug": "yunjiexian",
+    "clientKey": "clash-verge-rev",
+    "status": "conditional",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-yunjiexian",
+    "brandSlug": "yunjiexian",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-yunjiexian",
+    "brandSlug": "yunjiexian",
+    "clientKey": "shadowrocket",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-yunjiexian",
+    "brandSlug": "yunjiexian",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-yunjiexian",
+    "brandSlug": "yunjiexian",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-yunjiexian",
+    "brandSlug": "yunjiexian",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-yunjiexian",
+    "brandSlug": "yunjiexian",
+    "clientKey": "self",
+    "status": "reported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-liulian",
+    "brandSlug": "liulian",
+    "clientKey": "clash-verge-rev",
+    "status": "conditional",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-liulian",
+    "brandSlug": "liulian",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-liulian",
+    "brandSlug": "liulian",
+    "clientKey": "shadowrocket",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-liulian",
+    "brandSlug": "liulian",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-liulian",
+    "brandSlug": "liulian",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-liulian",
+    "brandSlug": "liulian",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-liulian",
+    "brandSlug": "liulian",
+    "clientKey": "self",
+    "status": "reported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-shenxing",
+    "brandSlug": "shenxing",
+    "clientKey": "clash-verge-rev",
+    "status": "conditional",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-shenxing",
+    "brandSlug": "shenxing",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-shenxing",
+    "brandSlug": "shenxing",
+    "clientKey": "shadowrocket",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-shenxing",
+    "brandSlug": "shenxing",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-shenxing",
+    "brandSlug": "shenxing",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-shenxing",
+    "brandSlug": "shenxing",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-shenxing",
+    "brandSlug": "shenxing",
+    "clientKey": "self",
+    "status": "reported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-huanqiuti",
+    "brandSlug": "huanqiuti",
+    "clientKey": "clash-verge-rev",
+    "status": "conditional",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-huanqiuti",
+    "brandSlug": "huanqiuti",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-huanqiuti",
+    "brandSlug": "huanqiuti",
+    "clientKey": "shadowrocket",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-huanqiuti",
+    "brandSlug": "huanqiuti",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-huanqiuti",
+    "brandSlug": "huanqiuti",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-huanqiuti",
+    "brandSlug": "huanqiuti",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-huanqiuti",
+    "brandSlug": "huanqiuti",
+    "clientKey": "self",
+    "status": "reported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-tiziyun",
+    "brandSlug": "tiziyun",
+    "clientKey": "clash-verge-rev",
+    "status": "conditional",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-tiziyun",
+    "brandSlug": "tiziyun",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-tiziyun",
+    "brandSlug": "tiziyun",
+    "clientKey": "shadowrocket",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-tiziyun",
+    "brandSlug": "tiziyun",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-tiziyun",
+    "brandSlug": "tiziyun",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-tiziyun",
+    "brandSlug": "tiziyun",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-tiziyun",
+    "brandSlug": "tiziyun",
+    "clientKey": "self",
+    "status": "reported",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-lingdong",
+    "brandSlug": "lingdong",
+    "clientKey": "clash-verge-rev",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-lingdong",
+    "brandSlug": "lingdong",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-lingdong",
+    "brandSlug": "lingdong",
+    "clientKey": "shadowrocket",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-lingdong",
+    "brandSlug": "lingdong",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-lingdong",
+    "brandSlug": "lingdong",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-lingdong",
+    "brandSlug": "lingdong",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-lingdong",
+    "brandSlug": "lingdong",
+    "clientKey": "self",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-wavenet",
+    "brandSlug": "wavenet",
+    "clientKey": "clash-verge-rev",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-wavenet",
+    "brandSlug": "wavenet",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-wavenet",
+    "brandSlug": "wavenet",
+    "clientKey": "shadowrocket",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-wavenet",
+    "brandSlug": "wavenet",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-wavenet",
+    "brandSlug": "wavenet",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-wavenet",
+    "brandSlug": "wavenet",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-wavenet",
+    "brandSlug": "wavenet",
+    "clientKey": "self",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-edgenova",
+    "brandSlug": "edgenova",
+    "clientKey": "clash-verge-rev",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-edgenova",
+    "brandSlug": "edgenova",
+    "clientKey": "flclash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-edgenova",
+    "brandSlug": "edgenova",
+    "clientKey": "shadowrocket",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-edgenova",
+    "brandSlug": "edgenova",
+    "clientKey": "v2rayn",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-edgenova",
+    "brandSlug": "edgenova",
+    "clientKey": "stash",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-edgenova",
+    "brandSlug": "edgenova",
+    "clientKey": "sing-box",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-edgenova",
+    "brandSlug": "edgenova",
+    "clientKey": "self",
+    "status": "unknown",
+    "sourceId": "SRC-001",
+    "confirmedAt": "2026-11-30"
+  }
+]

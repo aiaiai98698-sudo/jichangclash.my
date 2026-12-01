@@ -1,0 +1,2306 @@
+[
+  {
+    "brandId": "brand-guangsu",
+    "brandSlug": "guangsu",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，无逐节点验证记录"
+  },
+  {
+    "brandId": "brand-guangsu",
+    "brandSlug": "guangsu",
+    "category": "ai",
+    "service": "Claude",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-guangsu",
+    "brandSlug": "guangsu",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，无逐节点验证记录"
+  },
+  {
+    "brandId": "brand-guangsu",
+    "brandSlug": "guangsu",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-guangsu",
+    "brandSlug": "guangsu",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-guangsu",
+    "brandSlug": "guangsu",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-guangsu",
+    "brandSlug": "guangsu",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-guangsu",
+    "brandSlug": "guangsu",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-guangsu",
+    "brandSlug": "guangsu",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-twilight",
+    "brandSlug": "twilight",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-twilight",
+    "brandSlug": "twilight",
+    "category": "ai",
+    "service": "Claude",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-twilight",
+    "brandSlug": "twilight",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，未提供逐节点验证"
+  },
+  {
+    "brandId": "brand-twilight",
+    "brandSlug": "twilight",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-twilight",
+    "brandSlug": "twilight",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-twilight",
+    "brandSlug": "twilight",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-twilight",
+    "brandSlug": "twilight",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-twilight",
+    "brandSlug": "twilight",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-twilight",
+    "brandSlug": "twilight",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-flycat",
+    "brandSlug": "flycat",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-flycat",
+    "brandSlug": "flycat",
+    "category": "ai",
+    "service": "Claude",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-flycat",
+    "brandSlug": "flycat",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，未提供逐节点验证"
+  },
+  {
+    "brandId": "brand-flycat",
+    "brandSlug": "flycat",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-flycat",
+    "brandSlug": "flycat",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-flycat",
+    "brandSlug": "flycat",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-flycat",
+    "brandSlug": "flycat",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-flycat",
+    "brandSlug": "flycat",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-flycat",
+    "brandSlug": "flycat",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-breezenet",
+    "brandSlug": "breezenet",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-breezenet",
+    "brandSlug": "breezenet",
+    "category": "ai",
+    "service": "Claude",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-breezenet",
+    "brandSlug": "breezenet",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，未提供逐节点验证"
+  },
+  {
+    "brandId": "brand-breezenet",
+    "brandSlug": "breezenet",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-breezenet",
+    "brandSlug": "breezenet",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-breezenet",
+    "brandSlug": "breezenet",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-breezenet",
+    "brandSlug": "breezenet",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-breezenet",
+    "brandSlug": "breezenet",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-breezenet",
+    "brandSlug": "breezenet",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-dalao",
+    "brandSlug": "dalao",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "unknown",
+    "note": "资料未提供统一逐项测试"
+  },
+  {
+    "brandId": "brand-dalao",
+    "brandSlug": "dalao",
+    "category": "ai",
+    "service": "Claude",
+    "status": "unknown",
+    "note": "资料未提供统一逐项测试"
+  },
+  {
+    "brandId": "brand-dalao",
+    "brandSlug": "dalao",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "unknown",
+    "note": "资料未提供统一逐项测试"
+  },
+  {
+    "brandId": "brand-dalao",
+    "brandSlug": "dalao",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-dalao",
+    "brandSlug": "dalao",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-dalao",
+    "brandSlug": "dalao",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-dalao",
+    "brandSlug": "dalao",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-dalao",
+    "brandSlug": "dalao",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-dalao",
+    "brandSlug": "dalao",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-xingdaomeng",
+    "brandSlug": "xingdaomeng",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-xingdaomeng",
+    "brandSlug": "xingdaomeng",
+    "category": "ai",
+    "service": "Claude",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-xingdaomeng",
+    "brandSlug": "xingdaomeng",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，未提供逐节点验证"
+  },
+  {
+    "brandId": "brand-xingdaomeng",
+    "brandSlug": "xingdaomeng",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-xingdaomeng",
+    "brandSlug": "xingdaomeng",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-xingdaomeng",
+    "brandSlug": "xingdaomeng",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-xingdaomeng",
+    "brandSlug": "xingdaomeng",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-xingdaomeng",
+    "brandSlug": "xingdaomeng",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-xingdaomeng",
+    "brandSlug": "xingdaomeng",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-invisible",
+    "brandSlug": "invisible",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-invisible",
+    "brandSlug": "invisible",
+    "category": "ai",
+    "service": "Claude",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，未提供逐节点验证"
+  },
+  {
+    "brandId": "brand-invisible",
+    "brandSlug": "invisible",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，未提供逐节点验证"
+  },
+  {
+    "brandId": "brand-invisible",
+    "brandSlug": "invisible",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-invisible",
+    "brandSlug": "invisible",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-invisible",
+    "brandSlug": "invisible",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-invisible",
+    "brandSlug": "invisible",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-invisible",
+    "brandSlug": "invisible",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，未提供逐节点验证"
+  },
+  {
+    "brandId": "brand-invisible",
+    "brandSlug": "invisible",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-xiaoming-cloud",
+    "brandSlug": "xiaoming-cloud",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，未提供逐节点验证"
+  },
+  {
+    "brandId": "brand-xiaoming-cloud",
+    "brandSlug": "xiaoming-cloud",
+    "category": "ai",
+    "service": "Claude",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-xiaoming-cloud",
+    "brandSlug": "xiaoming-cloud",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，未提供逐节点验证"
+  },
+  {
+    "brandId": "brand-xiaoming-cloud",
+    "brandSlug": "xiaoming-cloud",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-xiaoming-cloud",
+    "brandSlug": "xiaoming-cloud",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-xiaoming-cloud",
+    "brandSlug": "xiaoming-cloud",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-xiaoming-cloud",
+    "brandSlug": "xiaoming-cloud",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-xiaoming-cloud",
+    "brandSlug": "xiaoming-cloud",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-xiaoming-cloud",
+    "brandSlug": "xiaoming-cloud",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-worryfree",
+    "brandSlug": "worryfree",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-worryfree",
+    "brandSlug": "worryfree",
+    "category": "ai",
+    "service": "Claude",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-worryfree",
+    "brandSlug": "worryfree",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，未提供逐节点验证"
+  },
+  {
+    "brandId": "brand-worryfree",
+    "brandSlug": "worryfree",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-worryfree",
+    "brandSlug": "worryfree",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-worryfree",
+    "brandSlug": "worryfree",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-worryfree",
+    "brandSlug": "worryfree",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-worryfree",
+    "brandSlug": "worryfree",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-worryfree",
+    "brandSlug": "worryfree",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-v2tu",
+    "brandSlug": "v2tu",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-v2tu",
+    "brandSlug": "v2tu",
+    "category": "ai",
+    "service": "Claude",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-v2tu",
+    "brandSlug": "v2tu",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，未提供逐节点验证"
+  },
+  {
+    "brandId": "brand-v2tu",
+    "brandSlug": "v2tu",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-v2tu",
+    "brandSlug": "v2tu",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-v2tu",
+    "brandSlug": "v2tu",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-v2tu",
+    "brandSlug": "v2tu",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-v2tu",
+    "brandSlug": "v2tu",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-v2tu",
+    "brandSlug": "v2tu",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-firefly",
+    "brandSlug": "firefly",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-firefly",
+    "brandSlug": "firefly",
+    "category": "ai",
+    "service": "Claude",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-firefly",
+    "brandSlug": "firefly",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，未提供逐节点验证"
+  },
+  {
+    "brandId": "brand-firefly",
+    "brandSlug": "firefly",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-firefly",
+    "brandSlug": "firefly",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-firefly",
+    "brandSlug": "firefly",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-firefly",
+    "brandSlug": "firefly",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-firefly",
+    "brandSlug": "firefly",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-firefly",
+    "brandSlug": "firefly",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-ermao",
+    "brandSlug": "ermao",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-ermao",
+    "brandSlug": "ermao",
+    "category": "ai",
+    "service": "Claude",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，未提供逐节点验证"
+  },
+  {
+    "brandId": "brand-ermao",
+    "brandSlug": "ermao",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，未提供逐节点验证"
+  },
+  {
+    "brandId": "brand-ermao",
+    "brandSlug": "ermao",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-ermao",
+    "brandSlug": "ermao",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-ermao",
+    "brandSlug": "ermao",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-ermao",
+    "brandSlug": "ermao",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-ermao",
+    "brandSlug": "ermao",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-ermao",
+    "brandSlug": "ermao",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-yuzhou",
+    "brandSlug": "yuzhou",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "unknown",
+    "note": "资料为待核实"
+  },
+  {
+    "brandId": "brand-yuzhou",
+    "brandSlug": "yuzhou",
+    "category": "ai",
+    "service": "Claude",
+    "status": "unknown",
+    "note": "资料为待核实"
+  },
+  {
+    "brandId": "brand-yuzhou",
+    "brandSlug": "yuzhou",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "unknown",
+    "note": "资料为待核实"
+  },
+  {
+    "brandId": "brand-yuzhou",
+    "brandSlug": "yuzhou",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-yuzhou",
+    "brandSlug": "yuzhou",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-yuzhou",
+    "brandSlug": "yuzhou",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-yuzhou",
+    "brandSlug": "yuzhou",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-yuzhou",
+    "brandSlug": "yuzhou",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-yuzhou",
+    "brandSlug": "yuzhou",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-u1s1",
+    "brandSlug": "u1s1",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-u1s1",
+    "brandSlug": "u1s1",
+    "category": "ai",
+    "service": "Claude",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-u1s1",
+    "brandSlug": "u1s1",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，未提供逐节点验证"
+  },
+  {
+    "brandId": "brand-u1s1",
+    "brandSlug": "u1s1",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-u1s1",
+    "brandSlug": "u1s1",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-u1s1",
+    "brandSlug": "u1s1",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-u1s1",
+    "brandSlug": "u1s1",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-u1s1",
+    "brandSlug": "u1s1",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-u1s1",
+    "brandSlug": "u1s1",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-civet",
+    "brandSlug": "civet",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-civet",
+    "brandSlug": "civet",
+    "category": "ai",
+    "service": "Claude",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-civet",
+    "brandSlug": "civet",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，未提供逐节点验证"
+  },
+  {
+    "brandId": "brand-civet",
+    "brandSlug": "civet",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-civet",
+    "brandSlug": "civet",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-civet",
+    "brandSlug": "civet",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-civet",
+    "brandSlug": "civet",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-civet",
+    "brandSlug": "civet",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-civet",
+    "brandSlug": "civet",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-jilian",
+    "brandSlug": "jilian",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "unknown",
+    "note": "品牌资料仅称覆盖常见 AI 工具场景，未逐项记录"
+  },
+  {
+    "brandId": "brand-jilian",
+    "brandSlug": "jilian",
+    "category": "ai",
+    "service": "Claude",
+    "status": "unknown",
+    "note": "品牌资料仅称覆盖常见 AI 工具场景，未逐项记录"
+  },
+  {
+    "brandId": "brand-jilian",
+    "brandSlug": "jilian",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "unknown",
+    "note": "品牌资料仅称覆盖常见 AI 工具场景，未逐项记录"
+  },
+  {
+    "brandId": "brand-jilian",
+    "brandSlug": "jilian",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-jilian",
+    "brandSlug": "jilian",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-jilian",
+    "brandSlug": "jilian",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-jilian",
+    "brandSlug": "jilian",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-jilian",
+    "brandSlug": "jilian",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-jilian",
+    "brandSlug": "jilian",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-guangnianti",
+    "brandSlug": "guangnianti",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "unknown",
+    "note": "品牌资料称支持常见 AI 工具场景，未逐项记录"
+  },
+  {
+    "brandId": "brand-guangnianti",
+    "brandSlug": "guangnianti",
+    "category": "ai",
+    "service": "Claude",
+    "status": "unknown",
+    "note": "品牌资料称支持常见 AI 工具场景，未逐项记录"
+  },
+  {
+    "brandId": "brand-guangnianti",
+    "brandSlug": "guangnianti",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "unknown",
+    "note": "品牌资料称支持常见 AI 工具场景，未逐项记录"
+  },
+  {
+    "brandId": "brand-guangnianti",
+    "brandSlug": "guangnianti",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-guangnianti",
+    "brandSlug": "guangnianti",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-guangnianti",
+    "brandSlug": "guangnianti",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-guangnianti",
+    "brandSlug": "guangnianti",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-guangnianti",
+    "brandSlug": "guangnianti",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-guangnianti",
+    "brandSlug": "guangnianti",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-yifan",
+    "brandSlug": "yifan",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-yifan",
+    "brandSlug": "yifan",
+    "category": "ai",
+    "service": "Claude",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-yifan",
+    "brandSlug": "yifan",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，未提供逐节点验证"
+  },
+  {
+    "brandId": "brand-yifan",
+    "brandSlug": "yifan",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-yifan",
+    "brandSlug": "yifan",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-yifan",
+    "brandSlug": "yifan",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-yifan",
+    "brandSlug": "yifan",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-yifan",
+    "brandSlug": "yifan",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-yifan",
+    "brandSlug": "yifan",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-sogo",
+    "brandSlug": "sogo",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-sogo",
+    "brandSlug": "sogo",
+    "category": "ai",
+    "service": "Claude",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，未提供逐节点验证"
+  },
+  {
+    "brandId": "brand-sogo",
+    "brandSlug": "sogo",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，未提供逐节点验证"
+  },
+  {
+    "brandId": "brand-sogo",
+    "brandSlug": "sogo",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-sogo",
+    "brandSlug": "sogo",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-sogo",
+    "brandSlug": "sogo",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-sogo",
+    "brandSlug": "sogo",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，未提供逐节点验证"
+  },
+  {
+    "brandId": "brand-sogo",
+    "brandSlug": "sogo",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-sogo",
+    "brandSlug": "sogo",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，未提供逐节点验证"
+  },
+  {
+    "brandId": "brand-kexin",
+    "brandSlug": "kexin",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "unknown",
+    "note": "品牌资料明确称 AI 与流媒体缺乏统一实测数据"
+  },
+  {
+    "brandId": "brand-kexin",
+    "brandSlug": "kexin",
+    "category": "ai",
+    "service": "Claude",
+    "status": "unknown",
+    "note": "品牌资料明确称 AI 与流媒体缺乏统一实测数据"
+  },
+  {
+    "brandId": "brand-kexin",
+    "brandSlug": "kexin",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "unknown",
+    "note": "品牌资料明确称 AI 与流媒体缺乏统一实测数据"
+  },
+  {
+    "brandId": "brand-kexin",
+    "brandSlug": "kexin",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-kexin",
+    "brandSlug": "kexin",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-kexin",
+    "brandSlug": "kexin",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-kexin",
+    "brandSlug": "kexin",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-kexin",
+    "brandSlug": "kexin",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-kexin",
+    "brandSlug": "kexin",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-sujie",
+    "brandSlug": "sujie",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "conditional",
+    "note": "品牌资料强调 AI 场景，同时提示受 IP、地区与平台规则影响"
+  },
+  {
+    "brandId": "brand-sujie",
+    "brandSlug": "sujie",
+    "category": "ai",
+    "service": "Claude",
+    "status": "conditional",
+    "note": "品牌资料强调 AI 场景，同时提示受 IP、地区与平台规则影响"
+  },
+  {
+    "brandId": "brand-sujie",
+    "brandSlug": "sujie",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "conditional",
+    "note": "品牌资料强调 AI 场景，同时提示受 IP、地区与平台规则影响"
+  },
+  {
+    "brandId": "brand-sujie",
+    "brandSlug": "sujie",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-sujie",
+    "brandSlug": "sujie",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-sujie",
+    "brandSlug": "sujie",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-sujie",
+    "brandSlug": "sujie",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-sujie",
+    "brandSlug": "sujie",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-sujie",
+    "brandSlug": "sujie",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-shanyue",
+    "brandSlug": "shanyue",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-shanyue",
+    "brandSlug": "shanyue",
+    "category": "ai",
+    "service": "Claude",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-shanyue",
+    "brandSlug": "shanyue",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，未提供逐节点验证"
+  },
+  {
+    "brandId": "brand-shanyue",
+    "brandSlug": "shanyue",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-shanyue",
+    "brandSlug": "shanyue",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-shanyue",
+    "brandSlug": "shanyue",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-shanyue",
+    "brandSlug": "shanyue",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-shanyue",
+    "brandSlug": "shanyue",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-shanyue",
+    "brandSlug": "shanyue",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-global",
+    "brandSlug": "global",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-global",
+    "brandSlug": "global",
+    "category": "ai",
+    "service": "Claude",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-global",
+    "brandSlug": "global",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "conditional",
+    "note": "品牌资料称视节点而定，未提供逐节点验证"
+  },
+  {
+    "brandId": "brand-global",
+    "brandSlug": "global",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-global",
+    "brandSlug": "global",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-global",
+    "brandSlug": "global",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-global",
+    "brandSlug": "global",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-global",
+    "brandSlug": "global",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-global",
+    "brandSlug": "global",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-shandianshu",
+    "brandSlug": "shandianshu",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "unknown",
+    "note": "资料未提供统一逐项测试"
+  },
+  {
+    "brandId": "brand-shandianshu",
+    "brandSlug": "shandianshu",
+    "category": "ai",
+    "service": "Claude",
+    "status": "unknown",
+    "note": "资料未提供统一逐项测试"
+  },
+  {
+    "brandId": "brand-shandianshu",
+    "brandSlug": "shandianshu",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "unknown",
+    "note": "资料未提供统一逐项测试"
+  },
+  {
+    "brandId": "brand-shandianshu",
+    "brandSlug": "shandianshu",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-shandianshu",
+    "brandSlug": "shandianshu",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-shandianshu",
+    "brandSlug": "shandianshu",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-shandianshu",
+    "brandSlug": "shandianshu",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-shandianshu",
+    "brandSlug": "shandianshu",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-shandianshu",
+    "brandSlug": "shandianshu",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-yunjiexian",
+    "brandSlug": "yunjiexian",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "unknown",
+    "note": "资料未提供统一逐项测试"
+  },
+  {
+    "brandId": "brand-yunjiexian",
+    "brandSlug": "yunjiexian",
+    "category": "ai",
+    "service": "Claude",
+    "status": "unknown",
+    "note": "资料未提供统一逐项测试"
+  },
+  {
+    "brandId": "brand-yunjiexian",
+    "brandSlug": "yunjiexian",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "unknown",
+    "note": "资料未提供统一逐项测试"
+  },
+  {
+    "brandId": "brand-yunjiexian",
+    "brandSlug": "yunjiexian",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-yunjiexian",
+    "brandSlug": "yunjiexian",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-yunjiexian",
+    "brandSlug": "yunjiexian",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-yunjiexian",
+    "brandSlug": "yunjiexian",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-yunjiexian",
+    "brandSlug": "yunjiexian",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-yunjiexian",
+    "brandSlug": "yunjiexian",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-liulian",
+    "brandSlug": "liulian",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "unknown",
+    "note": "资料未提供统一逐项测试"
+  },
+  {
+    "brandId": "brand-liulian",
+    "brandSlug": "liulian",
+    "category": "ai",
+    "service": "Claude",
+    "status": "unknown",
+    "note": "资料未提供统一逐项测试"
+  },
+  {
+    "brandId": "brand-liulian",
+    "brandSlug": "liulian",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "unknown",
+    "note": "资料未提供统一逐项测试"
+  },
+  {
+    "brandId": "brand-liulian",
+    "brandSlug": "liulian",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-liulian",
+    "brandSlug": "liulian",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-liulian",
+    "brandSlug": "liulian",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-liulian",
+    "brandSlug": "liulian",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-liulian",
+    "brandSlug": "liulian",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-liulian",
+    "brandSlug": "liulian",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-shenxing",
+    "brandSlug": "shenxing",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "unknown",
+    "note": "资料未提供统一逐项测试"
+  },
+  {
+    "brandId": "brand-shenxing",
+    "brandSlug": "shenxing",
+    "category": "ai",
+    "service": "Claude",
+    "status": "unknown",
+    "note": "资料未提供统一逐项测试"
+  },
+  {
+    "brandId": "brand-shenxing",
+    "brandSlug": "shenxing",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "unknown",
+    "note": "资料未提供统一逐项测试"
+  },
+  {
+    "brandId": "brand-shenxing",
+    "brandSlug": "shenxing",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-shenxing",
+    "brandSlug": "shenxing",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-shenxing",
+    "brandSlug": "shenxing",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-shenxing",
+    "brandSlug": "shenxing",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-shenxing",
+    "brandSlug": "shenxing",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-shenxing",
+    "brandSlug": "shenxing",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-huanqiuti",
+    "brandSlug": "huanqiuti",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "unknown",
+    "note": "资料未提供统一逐项测试"
+  },
+  {
+    "brandId": "brand-huanqiuti",
+    "brandSlug": "huanqiuti",
+    "category": "ai",
+    "service": "Claude",
+    "status": "unknown",
+    "note": "资料未提供统一逐项测试"
+  },
+  {
+    "brandId": "brand-huanqiuti",
+    "brandSlug": "huanqiuti",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "unknown",
+    "note": "资料未提供统一逐项测试"
+  },
+  {
+    "brandId": "brand-huanqiuti",
+    "brandSlug": "huanqiuti",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-huanqiuti",
+    "brandSlug": "huanqiuti",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-huanqiuti",
+    "brandSlug": "huanqiuti",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-huanqiuti",
+    "brandSlug": "huanqiuti",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-huanqiuti",
+    "brandSlug": "huanqiuti",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-huanqiuti",
+    "brandSlug": "huanqiuti",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-tiziyun",
+    "brandSlug": "tiziyun",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "conditional",
+    "note": "品牌资料称可解锁，非独立实测"
+  },
+  {
+    "brandId": "brand-tiziyun",
+    "brandSlug": "tiziyun",
+    "category": "ai",
+    "service": "Claude",
+    "status": "conditional",
+    "note": "品牌资料称可解锁，非独立实测"
+  },
+  {
+    "brandId": "brand-tiziyun",
+    "brandSlug": "tiziyun",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "conditional",
+    "note": "品牌资料称可解锁，非独立实测"
+  },
+  {
+    "brandId": "brand-tiziyun",
+    "brandSlug": "tiziyun",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "conditional",
+    "note": "品牌资料称完美解锁，非独立实测"
+  },
+  {
+    "brandId": "brand-tiziyun",
+    "brandSlug": "tiziyun",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "conditional",
+    "note": "品牌资料称完美解锁，非独立实测"
+  },
+  {
+    "brandId": "brand-tiziyun",
+    "brandSlug": "tiziyun",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-tiziyun",
+    "brandSlug": "tiziyun",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-tiziyun",
+    "brandSlug": "tiziyun",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "conditional",
+    "note": "品牌资料称完美解锁，非独立实测"
+  },
+  {
+    "brandId": "brand-tiziyun",
+    "brandSlug": "tiziyun",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "reported",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-lingdong",
+    "brandSlug": "lingdong",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "reported",
+    "note": "2026-07 第三方测试摘要称 OpenAI 各地区基本全解锁"
+  },
+  {
+    "brandId": "brand-lingdong",
+    "brandSlug": "lingdong",
+    "category": "ai",
+    "service": "Claude",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-lingdong",
+    "brandSlug": "lingdong",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-lingdong",
+    "brandSlug": "lingdong",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "conditional",
+    "note": "测试摘要称台湾落地识别偏欧，NF 识别 ES，需按节点判断"
+  },
+  {
+    "brandId": "brand-lingdong",
+    "brandSlug": "lingdong",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "conditional",
+    "note": "测试摘要称台湾落地识别偏欧，D+ 识别 ES，需按节点判断"
+  },
+  {
+    "brandId": "brand-lingdong",
+    "brandSlug": "lingdong",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "conditional",
+    "note": "测试摘要称新/台 YouTube 送中，部分节点不可用"
+  },
+  {
+    "brandId": "brand-lingdong",
+    "brandSlug": "lingdong",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-lingdong",
+    "brandSlug": "lingdong",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "conditional",
+    "note": "测试摘要称 TikTok 多失败"
+  },
+  {
+    "brandId": "brand-lingdong",
+    "brandSlug": "lingdong",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-wavenet",
+    "brandSlug": "wavenet",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "unknown",
+    "note": "历史资料未提供实测"
+  },
+  {
+    "brandId": "brand-wavenet",
+    "brandSlug": "wavenet",
+    "category": "ai",
+    "service": "Claude",
+    "status": "unknown",
+    "note": "历史资料未提供实测"
+  },
+  {
+    "brandId": "brand-wavenet",
+    "brandSlug": "wavenet",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "unknown",
+    "note": "历史资料未提供实测"
+  },
+  {
+    "brandId": "brand-wavenet",
+    "brandSlug": "wavenet",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-wavenet",
+    "brandSlug": "wavenet",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-wavenet",
+    "brandSlug": "wavenet",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-wavenet",
+    "brandSlug": "wavenet",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-wavenet",
+    "brandSlug": "wavenet",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-wavenet",
+    "brandSlug": "wavenet",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-edgenova",
+    "brandSlug": "edgenova",
+    "category": "ai",
+    "service": "ChatGPT",
+    "status": "unknown",
+    "note": "历史资料未提供逐项测试"
+  },
+  {
+    "brandId": "brand-edgenova",
+    "brandSlug": "edgenova",
+    "category": "ai",
+    "service": "Claude",
+    "status": "unknown",
+    "note": "历史资料未提供逐项测试"
+  },
+  {
+    "brandId": "brand-edgenova",
+    "brandSlug": "edgenova",
+    "category": "ai",
+    "service": "Gemini",
+    "status": "unknown",
+    "note": "历史资料未提供逐项测试"
+  },
+  {
+    "brandId": "brand-edgenova",
+    "brandSlug": "edgenova",
+    "category": "streaming",
+    "service": "Netflix",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-edgenova",
+    "brandSlug": "edgenova",
+    "category": "streaming",
+    "service": "Disney+",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-edgenova",
+    "brandSlug": "edgenova",
+    "category": "streaming",
+    "service": "YouTube",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-edgenova",
+    "brandSlug": "edgenova",
+    "category": "streaming",
+    "service": "HBO Max",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-edgenova",
+    "brandSlug": "edgenova",
+    "category": "streaming",
+    "service": "TikTok",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  },
+  {
+    "brandId": "brand-edgenova",
+    "brandSlug": "edgenova",
+    "category": "streaming",
+    "service": "Spotify",
+    "status": "unknown",
+    "note": "品牌资料记载支持，非本站独立实测"
+  }
+]

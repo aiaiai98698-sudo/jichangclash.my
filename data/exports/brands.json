@@ -1,0 +1,547 @@
+[
+  {
+    "id": "brand-guangsu",
+    "slug": "guangsu",
+    "name": "光速云",
+    "englishName": "Guangsu Cloud",
+    "tier": "primary",
+    "order": 1,
+    "founded": 2020,
+    "dataStatus": "reported",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-002",
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-twilight",
+    "slug": "twilight",
+    "name": "暮光加速",
+    "englishName": "Twilight Acceleration",
+    "tier": "key",
+    "order": 2,
+    "founded": 2023,
+    "dataStatus": "reported",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-flycat",
+    "slug": "flycat",
+    "name": "飞猫云",
+    "englishName": "FlyCat Cloud",
+    "tier": "key",
+    "order": 3,
+    "founded": 2023,
+    "dataStatus": "reported",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-breezenet",
+    "slug": "breezenet",
+    "name": "微风网络",
+    "englishName": "BreezeNet",
+    "tier": "key",
+    "order": 4,
+    "founded": 2023,
+    "dataStatus": "reported",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-dalao",
+    "slug": "dalao",
+    "name": "大佬云",
+    "englishName": "Dalao Cloud",
+    "tier": "key",
+    "order": 5,
+    "founded": 2024,
+    "dataStatus": "unknown",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-xingdaomeng",
+    "slug": "xingdaomeng",
+    "name": "星岛梦",
+    "englishName": "Star Island Dream",
+    "tier": "key",
+    "order": 6,
+    "founded": 2020,
+    "dataStatus": "reported",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-invisible",
+    "slug": "invisible",
+    "name": "隐形人",
+    "englishName": "Invisible",
+    "tier": "key",
+    "order": 7,
+    "founded": 2024,
+    "dataStatus": "reported",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-xiaoming-cloud",
+    "slug": "xiaoming-cloud",
+    "name": "小明 Cloud",
+    "englishName": "Xiaoming Cloud",
+    "tier": "key",
+    "order": 8,
+    "founded": 2024,
+    "dataStatus": "reported",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-worryfree",
+    "slug": "worryfree",
+    "name": "无忧链接",
+    "englishName": "WorryFree Link",
+    "tier": "key",
+    "order": 9,
+    "founded": 2025,
+    "dataStatus": "conflicted",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-v2tu",
+    "slug": "v2tu",
+    "name": "唯兔云",
+    "englishName": "V2Tu Cloud",
+    "tier": "key",
+    "order": 10,
+    "founded": 2023,
+    "dataStatus": "reported",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-firefly",
+    "slug": "firefly",
+    "name": "Firefly",
+    "englishName": "Firefly",
+    "tier": "key",
+    "order": 11,
+    "founded": null,
+    "dataStatus": "reported",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "candidate",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-ermao",
+    "slug": "ermao",
+    "name": "二猫云",
+    "englishName": "Ermao Cloud",
+    "tier": "database",
+    "order": 12,
+    "founded": 2023,
+    "dataStatus": "reported",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-yuzhou",
+    "slug": "yuzhou",
+    "name": "宇宙云",
+    "englishName": "Yuzhou Cloud",
+    "tier": "database",
+    "order": 13,
+    "founded": null,
+    "dataStatus": "historical",
+    "operatingStatus": "historical",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-u1s1",
+    "slug": "u1s1",
+    "name": "U1S1",
+    "englishName": "U1S1",
+    "tier": "database",
+    "order": 14,
+    "founded": 2025,
+    "dataStatus": "reported",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-civet",
+    "slug": "civet",
+    "name": "灵猫网络",
+    "englishName": "Civet Network",
+    "tier": "database",
+    "order": 15,
+    "founded": 2025,
+    "dataStatus": "reported",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-jilian",
+    "slug": "jilian",
+    "name": "极连云",
+    "englishName": "Jilian Cloud",
+    "tier": "database",
+    "order": 16,
+    "founded": 2024,
+    "dataStatus": "unknown",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-guangnianti",
+    "slug": "guangnianti",
+    "name": "光年梯",
+    "englishName": "Guangnian Ti",
+    "tier": "database",
+    "order": 17,
+    "founded": 2025,
+    "dataStatus": "unknown",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-yifan",
+    "slug": "yifan",
+    "name": "一翻云",
+    "englishName": "Yifan Cloud",
+    "tier": "database",
+    "order": 18,
+    "founded": 2025,
+    "dataStatus": "reported",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-sogo",
+    "slug": "sogo",
+    "name": "SOGO云",
+    "englishName": "SOGO Cloud",
+    "tier": "database",
+    "order": 19,
+    "founded": null,
+    "dataStatus": "reported",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-kexin",
+    "slug": "kexin",
+    "name": "可信云",
+    "englishName": "Kexin Cloud",
+    "tier": "database",
+    "order": 20,
+    "founded": 2024,
+    "dataStatus": "unknown",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-sujie",
+    "slug": "sujie",
+    "name": "速界",
+    "englishName": "SpeedWorld",
+    "tier": "database",
+    "order": 21,
+    "founded": 2024,
+    "dataStatus": "unknown",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-shanyue",
+    "slug": "shanyue",
+    "name": "闪跃",
+    "englishName": "FlashLeap",
+    "tier": "database",
+    "order": 22,
+    "founded": null,
+    "dataStatus": "reported",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-global",
+    "slug": "global",
+    "name": "全球云",
+    "englishName": "Global Cloud",
+    "tier": "database",
+    "order": 23,
+    "founded": null,
+    "dataStatus": "reported",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-shandianshu",
+    "slug": "shandianshu",
+    "name": "闪电鼠",
+    "englishName": "Shandianshu",
+    "tier": "database",
+    "order": 24,
+    "founded": 2024,
+    "dataStatus": "unknown",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-yunjiexian",
+    "slug": "yunjiexian",
+    "name": "云界线",
+    "englishName": "Yunjiexian",
+    "tier": "database",
+    "order": 25,
+    "founded": 2024,
+    "dataStatus": "unknown",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "candidate",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-liulian",
+    "slug": "liulian",
+    "name": "榴莲云",
+    "englishName": "Liulian Cloud",
+    "tier": "database",
+    "order": 26,
+    "founded": 2024,
+    "dataStatus": "unknown",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-shenxing",
+    "slug": "shenxing",
+    "name": "神行加速",
+    "englishName": "Shenxing",
+    "tier": "database",
+    "order": 27,
+    "founded": 2024,
+    "dataStatus": "unknown",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-huanqiuti",
+    "slug": "huanqiuti",
+    "name": "环球梯",
+    "englishName": "Huanqiu Ti",
+    "tier": "database",
+    "order": 28,
+    "founded": 2024,
+    "dataStatus": "unknown",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-tiziyun",
+    "slug": "tiziyun",
+    "name": "梯子云",
+    "englishName": "Ladder Cloud",
+    "tier": "database",
+    "order": 29,
+    "founded": 2025,
+    "dataStatus": "unknown",
+    "operatingStatus": "unconfirmed",
+    "linkStatus": "unverified",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-lingdong",
+    "slug": "lingdong",
+    "name": "灵动云",
+    "englishName": "Lingdong Cloud",
+    "tier": "historical",
+    "order": 30,
+    "founded": 2025,
+    "dataStatus": "historical",
+    "operatingStatus": "historical",
+    "linkStatus": "candidate",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-wavenet",
+    "slug": "wavenet",
+    "name": "浪网",
+    "englishName": "WaveNet",
+    "tier": "historical",
+    "order": 31,
+    "founded": null,
+    "dataStatus": "historical",
+    "operatingStatus": "historical",
+    "linkStatus": "candidate",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  },
+  {
+    "id": "brand-edgenova",
+    "slug": "edgenova",
+    "name": "边缘节点 EdgeNova",
+    "englishName": "EdgeNova",
+    "tier": "historical",
+    "order": 32,
+    "founded": null,
+    "dataStatus": "historical",
+    "operatingStatus": "historical",
+    "linkStatus": "candidate",
+    "sources": [
+      "SRC-001"
+    ],
+    "updatedAt": "2026-11-30",
+    "confirmedAt": "2026-11-30"
+  }
+]

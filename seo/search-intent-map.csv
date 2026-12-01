@@ -1,0 +1,7 @@
+intent,description,page_patterns
+导航,用户已知品牌或客户端，寻找入口,"/clients/*, /brands/*"
+信息,用户学习概念、格式或原理,"/guides/*, /lab/lines"
+商业调查,用户比较品牌、价格与适用场景,"/recommend/*, /pricing/*, /reviews/*"
+交易,用户准备核对套餐并购买,"/brands/* (plans), /pricing/*"
+问题解决,用户遇到订阅、连接、DNS 或可用性问题,"/support/*, /guides/*"
+风险,用户评估停运、退款与长期预付,"/support/risk, /support/refund"

@@ -1,0 +1,28 @@
+{
+  "name": "jichangclash-my",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "机场 Clash · Clash Connect Intelligence — 机场推荐、Clash 客户端、订阅知识与消费决策网站",
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "node scripts/build/clean.mjs && node scripts/build/extract-pillar-faq.mjs && node scripts/build/extract-articles.mjs && vitepress build && node scripts/build/normalize-html.mjs && node scripts/build/generate-sitemap.mjs && pagefind --site .vitepress/dist",
+    "preview": "vitepress preview",
+    "check:data": "tsx scripts/validation/check-data.ts",
+    "check:links": "node scripts/validation/check-links.mjs",
+    "check:keywords": "node scripts/validation/check-keywords.mjs",
+    "test": "playwright test",
+    "seo:export": "tsx scripts/build/export-seo.ts",
+    "data:export": "tsx scripts/build/export-data.ts",
+    "outlines:export": "tsx scripts/build/export-outlines.ts",
+    "verify": "node scripts/validation/verify-build.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "pagefind": "^1.4.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.2",
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.18"
+  }
+}

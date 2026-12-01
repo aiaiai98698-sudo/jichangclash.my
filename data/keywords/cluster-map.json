@@ -1,0 +1,117 @@
+[
+  {
+    "id": "recommend",
+    "name": "机场推荐",
+    "hub": "/recommend/",
+    "pages": [
+      "/recommend/best",
+      "/recommend/stable",
+      "/recommend/value",
+      "/recommend/beginner",
+      "/recommend/clash",
+      "/recommend/budget",
+      "/recommend/dedicated",
+      "/recommend/free"
+    ]
+  },
+  {
+    "id": "pricing",
+    "name": "价格与套餐",
+    "hub": "/pricing/",
+    "pages": [
+      "/pricing/monthly",
+      "/pricing/yearly",
+      "/pricing/onetime",
+      "/pricing/unlimited",
+      "/pricing/large",
+      "/pricing/coupons",
+      "/pricing/history"
+    ]
+  },
+  {
+    "id": "brands",
+    "name": "机场品牌",
+    "hub": "/brands/",
+    "pages": [
+      "/brands/top",
+      "/brands/clash",
+      "/brands/custom-client",
+      "/brands/compare",
+      "/brands/history",
+      "/brands/unverified"
+    ]
+  },
+  {
+    "id": "vpn",
+    "name": "VPN 与加速器",
+    "hub": "/guides/vpn-accelerator",
+    "pages": []
+  },
+  {
+    "id": "clients",
+    "name": "客户端软件",
+    "hub": "/clients/",
+    "pages": [
+      "/clients/windows",
+      "/clients/android",
+      "/clients/ios",
+      "/clients/macos",
+      "/clients/linux",
+      "/clients/openwrt",
+      "/clients/compatibility"
+    ]
+  },
+  {
+    "id": "ai",
+    "name": "AI 与流媒体",
+    "hub": "/guides/ai-streaming",
+    "pages": [
+      "/lab/availability"
+    ]
+  },
+  {
+    "id": "lab",
+    "name": "线路与节点",
+    "hub": "/lab/",
+    "pages": [
+      "/lab/lines",
+      "/lab/performance",
+      "/lab/availability",
+      "/lab/methodology"
+    ]
+  },
+  {
+    "id": "guides",
+    "name": "使用教程",
+    "hub": "/guides/",
+    "pages": [
+      "/guides/beginner",
+      "/guides/subscription",
+      "/guides/yaml",
+      "/guides/rules",
+      "/guides/tun",
+      "/guides/dns",
+      "/guides/router"
+    ]
+  },
+  {
+    "id": "support",
+    "name": "故障排查",
+    "hub": "/support/",
+    "pages": [
+      "/support/diagnosis",
+      "/support/subscription-failure",
+      "/support/node-timeout",
+      "/support/dns"
+    ]
+  },
+  {
+    "id": "risk",
+    "name": "风险与替代",
+    "hub": "/support/risk",
+    "pages": [
+      "/support/refund",
+      "/support/alternatives"
+    ]
+  }
+]

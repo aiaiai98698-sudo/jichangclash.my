@@ -1,0 +1,79 @@
+:root {
+  --jc-bg: #f8fafc;
+  --jc-surface: #ffffff;
+  --jc-surface-soft: #f1f5f9;
+  --jc-ink: #10283e;
+  --jc-ink-soft: #334e68;
+  --jc-muted: #64748b;
+  --jc-line: #e2e8f0;
+  --jc-line-strong: #cbd5e1;
+  --jc-navy: #142c45;
+  --jc-navy-deep: #101d30;
+  --jc-blue: #1677a5;
+  --jc-blue-bright: #0b8fc4;
+  --jc-cyan: #38bdf8;
+  --jc-cyan-soft: #e0f2fe;
+  --jc-green: #059669;
+  --jc-green-soft: #ecfdf5;
+  --jc-amber: #d97706;
+  --jc-amber-soft: #fffbeb;
+  --jc-red: #dc2626;
+  --jc-red-soft: #fef2f2;
+  --jc-violet: #7c3aed;
+  --jc-radius-sm: 8px;
+  --jc-radius: 12px;
+  --jc-radius-lg: 18px;
+  --jc-radius-xl: 26px;
+  --jc-shadow-sm: 0 1px 2px rgba(16, 40, 62, 0.05);
+  --jc-shadow: 0 10px 30px -18px rgba(16, 40, 62, 0.32);
+  --jc-shadow-lg: 0 28px 70px -38px rgba(16, 40, 62, 0.4);
+  --jc-max: 1220px;
+  --jc-font:
+    'Inter', 'Segoe UI Variable', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+  --jc-mono: 'SFMono-Regular', 'Cascadia Code', 'Roboto Mono', Consolas, monospace;
+  --vp-c-brand-1: var(--jc-blue);
+  --vp-c-brand-2: #115f85;
+  --vp-c-brand-3: #0d4e6e;
+  --vp-c-brand-soft: rgba(22, 119, 165, 0.1);
+  --vp-c-bg: var(--jc-bg);
+  --vp-c-bg-alt: #f1f5f9;
+  --vp-c-bg-soft: #f8fafc;
+  --vp-c-text-1: var(--jc-ink);
+  --vp-c-text-2: var(--jc-muted);
+  --vp-c-text-3: #94a3b8;
+  --vp-c-divider: var(--jc-line);
+  --vp-c-gutter: var(--jc-line);
+  --vp-font-family-base: var(--jc-font);
+  --vp-font-family-mono: var(--jc-mono);
+  --vp-layout-max-width: 1440px;
+  --vp-sidebar-width: 272px;
+  --vp-nav-height: 68px;
+  --vp-code-line-height: 1.7;
+}
+
+.dark {
+  --jc-bg: #0b1220;
+  --jc-surface: #0f1a2b;
+  --jc-surface-soft: #142235;
+  --jc-ink: #e6eef7;
+  --jc-ink-soft: #c3d2e2;
+  --jc-muted: #94a3b8;
+  --jc-line: #223047;
+  --jc-line-strong: #31415b;
+  --jc-navy: #0f1a2b;
+  --jc-cyan-soft: rgba(56, 189, 248, 0.1);
+  --jc-green-soft: rgba(5, 150, 105, 0.15);
+  --jc-amber-soft: rgba(217, 119, 6, 0.15);
+  --jc-red-soft: rgba(220, 38, 38, 0.15);
+  --vp-c-bg: var(--jc-bg);
+  --vp-c-bg-alt: #0d1726;
+  --vp-c-bg-soft: #101b2b;
+  --vp-c-text-1: var(--jc-ink);
+  --vp-c-text-2: var(--jc-muted);
+  --vp-c-text-3: #7b8ca3;
+  --vp-c-divider: var(--jc-line);
+  --jc-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --jc-shadow: 0 16px 40px -24px rgba(0, 0, 0, 0.65);
+  --jc-shadow-lg: 0 32px 70px -38px rgba(0, 0, 0, 0.8);
+}

@@ -1,0 +1,354 @@
+[
+  {
+    "url": "/articles/compare-six-fields",
+    "title": "同价位两个机场怎么比：价格、流量、客户端、线路、证据与风险六个字段",
+    "description": "同价位机场比较的六个字段：实际付款与周期、流量口径、客户端与订阅格式、线路资料、证据等级、风险条目。以 25 元档真实记录演示填表方法与排除顺序。",
+    "category": "对比",
+    "parentTopic": "/brands/compare",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/custom-client-vs-subscription",
+    "title": "专属客户端和第三方订阅怎么选：登录即用与 Clash 订阅的分界",
+    "description": "专属客户端和第三方订阅的区别在凭证形态：一个给账号，一个给可导入的订阅地址。用 32 份品牌档案里的 20 家自研客户端与 6 家不提供订阅的品牌，说明两条路线各自适合谁、排除谁。",
+    "category": "对比",
+    "parentTopic": "/brands/custom-client",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/shadowrocket-add-subscription",
+    "title": "Shadowrocket 如何添加订阅：从购买到节点选择",
+    "description": "Shadowrocket 添加订阅的完整顺序：App Store 地区与付费前提、三条导入入口、订阅更新、节点与规则、按需连接，以及导入失败时的五步排查。",
+    "category": "客户端教程",
+    "parentTopic": "/clients/ios",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/openwrt-openclash-vs-nikki",
+    "title": "OpenWrt 上 OpenClash 与 Nikki 怎么选：固件、依赖与性能",
+    "description": "OpenClash 与 Nikki 都用 Mihomo、都读 Clash YAML，差别在固件门槛、依赖数量、默认接管方式与排障资料量。本文按 24.10 与 23.05 两条固件线拆开选择条件，用依赖表与故障表说明装不上、跑不动时先查哪一层。",
+    "category": "对比",
+    "parentTopic": "/clients/openwrt",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/clash-verge-install-windows",
+    "title": "Clash Verge Rev Windows 安装教程",
+    "description": "Clash Verge Rev 在 Windows 上的安装流程，含 GitHub Releases 下载、x64 与 arm64 选包、首次启动设置、Clash YAML 订阅导入、系统代理与 TUN 切换、更新与卸载残留清理。",
+    "category": "客户端教程",
+    "parentTopic": "/clients/windows",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/flclash-vs-clash-verge",
+    "title": "FlClash 与 Clash Verge Rev 有什么区别",
+    "description": "FlClash 和 Clash Verge Rev 都用 Mihomo 内核，差别在平台覆盖、界面密度、可调项与订阅处理。按站内字段逐项对照两者的平台、订阅、难度与限制，给出按场景选择的顺序与六个问答。",
+    "category": "对比",
+    "parentTopic": "/clients/windows",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/v2rayn-import-subscription",
+    "title": "v2rayN 如何导入订阅链接：分组、更新与失败排查",
+    "description": "v2rayN 导入订阅的完整路径：判断链接是 Base64、分享链接还是 Clash YAML，再建订阅分组、更新节点、核对延迟，附导入失败的六类原因与 8 个常见问题。",
+    "category": "客户端教程",
+    "parentTopic": "/clients/windows",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/chatgpt-region-not-supported",
+    "title": "ChatGPT 提示地区不支持怎么办：先分账号级与网络级",
+    "description": "ChatGPT 提示地区不支持时，先判断限制在账号层还是网络层，再检查出口 IP、ASN、DNS、浏览器缓存、节点切换与平台风控。包含十分钟对照测试、修复顺序、验证标准与品牌资料读法。",
+    "category": "故障排查",
+    "parentTopic": "/guides/ai-streaming",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/claude-connection-failed",
+    "title": "Claude 连接失败怎么排查：先分账号层与网络层",
+    "description": "Claude 连接失败、消息不返回、登录后被拒时，按出口 IP 与 ASN、DNS 解析、账号与手机号验证、平台风控、客户端分流逐层排查。含十分钟对照测试、判断阈值与品牌资料读法。",
+    "category": "故障排查",
+    "parentTopic": "/guides/ai-streaming",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/gemini-something-went-wrong",
+    "title": "Gemini 出现 Something went wrong 怎么办",
+    "description": "Gemini 提示 Something went wrong 时，先做三次复现分清服务端故障与本地问题，再按出口 IP 与地区、账号地区与付款资料、浏览器环境、请求频率逐层排查，附对照测试与品牌资料读法。",
+    "category": "故障排查",
+    "parentTopic": "/guides/ai-streaming",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/netflix-proxy-error",
+    "title": "Netflix 显示代理错误怎么检查：从 IP 识别到账号地区的五层排查",
+    "description": "Netflix 提示代理或 VPN、只给自制剧、播放报地区不可用时，按提示原文、出口 IP 与 ASN、DNS 解析、节点线路、账号地区五层逐项检查，并说明为什么换节点常常没有变化。",
+    "category": "troubleshooting",
+    "parentTopic": "/guides/ai-streaming",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/youtube-slow",
+    "title": "YouTube 速度慢怎么排查：带宽、节点、设备与 DNS 分开看",
+    "description": "YouTube 加载慢、起播慢或播放中卡顿时，按带宽账、节点与线路、设备与本地网络、DNS 解析四层排查。含统计信息读法、地区测速区间与品牌套餐口径。",
+    "category": "故障排查",
+    "parentTopic": "/guides/ai-streaming",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/dns-fake-ip",
+    "title": "Clash fake-ip 是什么、什么时候会出问题",
+    "description": "fake-ip 让内核先返回 198.18 段虚拟地址，把真实解析推迟到连接建立时。本文拆开它与 redir-host 的差别、198.18 网段的来源、fake-ip-filter 的写法、TUN 下的 dns-mode，以及五类常见故障与验证顺序。",
+    "category": "DNS 与网络",
+    "parentTopic": "/guides/dns",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/clash-rules-not-working",
+    "title": "Clash 规则不生效怎么排查：顺序、命中与策略组",
+    "description": "Clash 规则不生效先看日志命中的规则名，再分四种结果处理：覆盖不足、顺序被压、策略组指向错误、改动没进入生效路径，附日志证据、覆写覆盖与 8 个常见问题。",
+    "category": "故障排查",
+    "parentTopic": "/guides/rules",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/nodes-disappear-after-update",
+    "title": "订阅更新后节点消失怎么办",
+    "description": "订阅更新后节点变少或归零，先分清真没了、没选中、被覆写过滤、格式变了四种情况。按返回体、选中配置、覆写、日志、后台账户的顺序排查，附七步对照表与日志关键字。",
+    "category": "故障排查",
+    "parentTopic": "/guides/subscription",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/tun-no-internet",
+    "title": "TUN 开启后不能上网怎么恢复：虚拟网卡、路由与 DNS 的回退顺序",
+    "description": "TUN 模式不能上网时先恢复再定位：关 TUN、退出客户端、恢复 DNS 与默认路由，再按虚拟网卡、路由、DNS、权限四层排查，附七步回退与验证方法。",
+    "category": "故障排查",
+    "parentTopic": "/guides/tun",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/ai-same-brand-different-node",
+    "title": "同一品牌不同节点 AI 结果为什么不同",
+    "description": "同一机场不同节点，ChatGPT、Claude、Gemini 的结果可能完全不同。原因在出口 IP、ASN、风控评分与账号画像的组合，以及资料记录缺少节点、日期、客户端与账号字段。含测试设计与读表方法。",
+    "category": "原理解读",
+    "parentTopic": "/lab/availability",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/multiplier-calculation",
+    "title": "机场倍率怎么算：1×、2×、有效流量与套餐成本",
+    "description": "机场倍率计算指南：用 1× 与 2× 的算术说明有效流量、加权倍率与每 GB 成本怎么变，列出资料中写明 1 倍或无倍率的五家品牌，并拆开年付、全年总量与一次性套餐里的倍率陷阱。",
+    "category": "线路知识",
+    "parentTopic": "/lab/lines",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/native-ip-vs-datacenter",
+    "title": "原生 IP 和机房 IP 有什么区别：ASN、识别与验证顺序",
+    "description": "原生 IP 与机房 IP 的差别在地址段归属与实际使用地是否一致，不在能不能用。本文拆开 ASN、whois、地理库与平台判断，用 32 份品牌档案里 3 处原生 IP 记录和 1 份第三方流媒体摘要说明这层标签能证明什么，并给出六步验证顺序。",
+    "category": "线路知识",
+    "parentTopic": "/lab/lines",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/iepl-vs-iplc",
+    "title": "IEPL 与 IPLC 有什么区别：专线形态、公网中转与验证方法",
+    "description": "IEPL 与 IPLC 的区别在接口与交付形态：前者是以太网专线，后者是传统私有租用电路，两者都描述路径而非速度。本文拆开专线与公网中转、延迟带宽丢包三层，用 23 条品牌线路标注与 0 条路由证据说明“专线”字样能证明什么，并给出六步验证顺序。",
+    "category": "线路知识",
+    "parentTopic": "/lab/lines",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/speed-test-reading",
+    "title": "机场测速报告怎么看：延迟、下载、上传、丢包与非晚高峰",
+    "description": "机场测速报告阅读指南：先看日期、时段、工具、节点与线程数，再拆延迟、下载、上传与丢包四项指标，说明本站 80 条记录为何只有量级价值，并给出一份可复核记录的字段清单。",
+    "category": "性能观测",
+    "parentTopic": "/lab/performance",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/hk-jp-sg-nodes",
+    "title": "香港、日本、新加坡节点怎么选：延迟区间、地区场景与线路",
+    "description": "香港、日本、新加坡节点怎么选：用 2026-10-19 的 48 条文字记录拆开三地延迟与下载区间，说明距离、线路与出口 IP 各自影响什么，并给出按用途选节点的顺序与六条常见问题。",
+    "category": "线路知识",
+    "parentTopic": "/lab/performance",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/per-gb-cost-calculation",
+    "title": "机场每 GB 成本怎么算：付款额、月均与流量口径的正确除法",
+    "description": "机场每 GB 成本只有一个算法，同周期付款金额除以同周期可用流量。用站内 2026-11-30 的月付、年付与一次性记录，拆开四种分母、六种错误算法、倍率与结转的影响，附三步算价法与核对顺序。",
+    "category": "套餐价格",
+    "parentTopic": "/pricing/",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/coupon-not-working",
+    "title": "机场优惠码为什么用不了：六类原因、排除条件与验证顺序",
+    "description": "优惠码用不了通常不是码写错，而是套餐范围、付款周期、活动期限、账户资格、输入格式或叠加规则之一不成立。用站内 35 个代码的排除条件与折扣回本月份，给出七步验证顺序。",
+    "category": "套餐价格",
+    "parentTopic": "/pricing/coupons",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/is-100gb-enough",
+    "title": "100GB 机场流量够用多久：按月用量、倍率与设备拆开算",
+    "description": "100GB 机场流量够用多久，取决于它是每月重置还是一次性总量。用站内 2026-11-30 的套餐记录，把 100GB 换算成小时、天数与月数，说明月付、年付、一次性三种口径的差别，以及倍率与设备如何改变结果。",
+    "category": "套餐价格",
+    "parentTopic": "/pricing/large",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/20-yuan-monthly-airport",
+    "title": "20 元以内月付机场怎么选：八条记录与三条选法",
+    "description": "20 元以内月付机场怎么选：八条真实月付记录、每 GB 与流量口径、低价异常值、限时与首月价、退款空白，以及一个月内可完成的验证清单。",
+    "category": "套餐价格",
+    "parentTopic": "/pricing/monthly",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/onetime-vs-monthly",
+    "title": "一次性流量包和月付哪个划算：临界月用量、有效期与停运风险",
+    "description": "一次性流量包和月付哪个划算，取决于月用量而非总价。用站内 30 条一次性记录与同品牌月付档，算八组临界月用量，拆开总流量口径、有效期与停运风险，给出六类适用场景与核对顺序。",
+    "category": "套餐价格",
+    "parentTopic": "/pricing/onetime",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/annual-vs-monthly-airport",
+    "title": "机场年付和月付哪个划算：盈亏平衡月数与真实套餐对比",
+    "description": "机场年付和月付哪个划算，取决于同规格盈亏平衡月数、全年总流量与停运损失。用 21 条年付记录与同品牌月付价，算清 6.56 与 7.8 个月两个可复算的平衡点，并给出适合月付与年付的人群边界。",
+    "category": "套餐价格",
+    "parentTopic": "/pricing/yearly",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/first-month-or-year",
+    "title": "新手第一次买机场选月付还是年付：验证窗口与损失上限",
+    "description": "第一次买机场选月付还是年付？先用一个月验证导入、晚高峰与目标服务，再看年付的两到三成折扣与全年锁定。含真实年付金额、中断损失与五条升年付条件。",
+    "category": "套餐价格",
+    "parentTopic": "/recommend/beginner",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/node-count-myth",
+    "title": "机场节点越多越好吗：节点数、倍率与可用性的判断顺序",
+    "description": "机场节点越多越好吗？节点数只回答容量与覆盖，不回答速度。用 32 份档案里 3 条节点总数记录、5 家 1 倍率记录与 288 格可用性状态，说明节点数、倍率、地区与质量该怎么分开核对。",
+    "category": "品牌选择",
+    "parentTopic": "/recommend/best",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/one-yuan-airport",
+    "title": "一元机场适合长期使用吗：可核实记录、流量限制与续费风险",
+    "description": "站内 32 家品牌、123 条当前套餐里没有一元或一分套餐的可核实记录，最低绝对价是 5 元 600GB。本文说明这个结论怎么得出，并用真实低价记录拆开限时、首购、折算线索、倍率与续费空白。",
+    "category": "套餐价格",
+    "parentTopic": "/recommend/budget",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/clash-conditional-support",
+    "title": "Clash 机场“条件支持”到底缺什么：2/11/6/9 分布与验证顺序",
+    "description": "Clash 机场标注“条件支持”，缺的是格式名、客户端名与覆盖范围三项之一。用 28 家档案的 2/11/6/9 分布、11 家原文措辞与四步验证，说明条件支持能不能付款。",
+    "category": "客户端兼容",
+    "parentTopic": "/recommend/clash",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/dedicated-claim-check",
+    "title": "机场“专线”宣传怎么验：从一句宣称走到一次 traceroute",
+    "description": "机场“专线”宣传验证指南：把 IEPL、IPLC、BGP 与中转拆回路径层，用 ASN、三次 traceroute 与同批测速记录逐项核对，说明 23 条线路标注为何仍是待核实，并给出向客服提问的五个句式。",
+    "category": "线路知识",
+    "parentTopic": "/recommend/dedicated",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/stability-test-7-days",
+    "title": "晚高峰稳定性怎么测：7 天记录法、时段与判据",
+    "description": "机场晚高峰稳定性怎么测？用 7 天记录法固定设备与时段，每天两轮采样，记录延迟 p95、抖动、丢包与失败次数，并提前写好通过、软失败、硬失败三条判据。",
+    "category": "测试方法",
+    "parentTopic": "/recommend/stable",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/read-airport-review",
+    "title": "如何阅读一篇机场深度评测：数据状态、套餐口径、测速证据与商业关系",
+    "description": "读机场评测先找四样东西：数据状态标注、套餐口径、测速证据等级、商业关系披露。缺一项就只能当导购看。含五种过度结论的识别方法与六项自检清单。",
+    "category": "评测方法",
+    "parentTopic": "/reviews/",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/migrate-airport",
+    "title": "换机场时订阅、客户端与规则怎么迁移：备份、导入、验证与回滚",
+    "description": "换机场的迁移顺序：先备份旧配置，再新建干净配置只导入新订阅，逐项验证后保留七到三十天回滚路径。含订阅格式识别、规则重建、凭证保护与 6 个常见问题。",
+    "category": "客户端教程",
+    "parentTopic": "/support/alternatives",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/proxy-off-no-internet",
+    "title": "关闭代理后没网怎么恢复",
+    "description": "关掉代理或 TUN 之后上不了网，先按关接管、退进程、清系统代理、改回自动 DNS、重启网卡的顺序恢复，再按系统代理、虚拟网卡、DNS、路由与应用层残留五处定位。",
+    "category": "故障排查",
+    "parentTopic": "/support/dns",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/dns-error-troubleshooting",
+    "title": "Clash DNS 错误怎么排查",
+    "description": "Clash 报 DNS 错误时，先分清 fake-ip 虚拟地址、上游解析器未生效、TUN 接管与 IPv6 绕过，再用四条命令取证，附修复顺序与 8 个常见问题。",
+    "category": "故障排查",
+    "parentTopic": "/support/dns",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/all-nodes-timeout",
+    "title": "所有机场节点突然超时怎么办",
+    "description": "所有节点突然超时，先换手机热点、核对订阅返回内容、读日志第一处报错，再按六层模型定位，附 24 小时到 7 天的处置与止损顺序。",
+    "category": "故障排查",
+    "parentTopic": "/support/node-timeout",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/refund-evidence",
+    "title": "机场不退款怎么办：订单、支付与工单证据，以及止损顺序",
+    "description": "机场明确不退款时能做的只有两件事：把订单、支付与工单材料补成一条时间线，再把损失停在已付金额。含证据分级、七天时间线、渠道边界与 6 个常见问题。",
+    "category": "风险与售后",
+    "parentTopic": "/support/refund",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/subscription-link-leak",
+    "title": "机场订阅链接泄露有什么风险",
+    "description": "订阅链接等同账号凭证，泄露后别人能用你的流量、占你的设备位，严重时把你挤下线。本文拆开四类凭证与六类泄露渠道，给出重置令牌的正确顺序与止损清单。",
+    "category": "风险与售后",
+    "parentTopic": "/support/risk",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/airport-shutdown-what-to-do",
+    "title": "机场突然停止服务应该怎么办：确认、取证、止损与迁移",
+    "description": "机场停运怎么办？先分清域名、账户、客户端与服务端四类原因，再按取证、止损、退款、替代与订阅迁移五步处理，附 8 个常见问题与状态字段读法。",
+    "category": "风险与售后",
+    "parentTopic": "/support/risk",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/subscription-200-empty",
+    "title": "订阅返回 200 但内容为空怎么办：状态码、返回体与日志",
+    "description": "200 只说明请求到达并被回应，不说明返回体是配置。本文按状态码、返回体外观、格式、UA 与日志五层拆开空订阅，用状态码表与返回体表给出每一步的第一动作，并说明哪些情况本地修不了。",
+    "category": "故障排查",
+    "parentTopic": "/support/subscription-failure",
+    "updated": "2026-12-01"
+  },
+  {
+    "url": "/articles/clash-verge-subscription-import-failed",
+    "title": "Clash Verge Rev 订阅导入失败怎么排查",
+    "description": "Clash Verge 订阅导入失败时，先看订阅返回的是 YAML、Base64、sing-box 还是空内容，再查 URL、UA、证书、系统时间与客户端日志，附导入四步与成功验证。",
+    "category": "故障排查",
+    "parentTopic": "/support/subscription-failure",
+    "updated": "2026-12-01"
+  }
+]

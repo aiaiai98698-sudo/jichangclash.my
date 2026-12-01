@@ -1,0 +1,766 @@
+[
+  {
+    "brandId": "brand-guangsu",
+    "brandSlug": "guangsu",
+    "founded": 2020,
+    "foundedNote": "品牌资料记载自 2020 年运营，未提供营业执照或独立存续证明",
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL",
+      "IPLC",
+      "BGP 三网优化"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "马来西亚",
+      "英国",
+      "法国",
+      "德国",
+      "土耳其",
+      "泰国",
+      "巴西"
+    ],
+    "subscriptionStatus": "reported",
+    "sources": [
+      "SRC-002",
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-twilight",
+    "brandSlug": "twilight",
+    "founded": 2023,
+    "foundedNote": "品牌资料记载 2023 年运营",
+    "protocols": [
+      "未统一标注"
+    ],
+    "lineTypes": [
+      "BGP 智能调度",
+      "专线级出口"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "subscriptionStatus": "unknown",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-flycat",
+    "brandSlug": "flycat",
+    "founded": 2023,
+    "foundedNote": "品牌资料记载 2023 年运营",
+    "protocols": [
+      "未统一标注"
+    ],
+    "lineTypes": [
+      "未统一标注"
+    ],
+    "regions": [
+      "亚太",
+      "欧美"
+    ],
+    "subscriptionStatus": "unknown",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-breezenet",
+    "brandSlug": "breezenet",
+    "founded": 2023,
+    "foundedNote": "品牌资料记载 2023 年运营；旧摘要与详细表存在差异",
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL"
+    ],
+    "regions": [
+      "香港",
+      "新加坡",
+      "日本",
+      "美国"
+    ],
+    "subscriptionStatus": "unknown",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-dalao",
+    "brandSlug": "dalao",
+    "founded": 2024,
+    "foundedNote": "品牌资料记载 2024 年运营",
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL"
+    ],
+    "regions": [
+      "未提供"
+    ],
+    "subscriptionStatus": "reported",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-xingdaomeng",
+    "brandSlug": "xingdaomeng",
+    "founded": 2020,
+    "foundedNote": "品牌资料记载 2020 年运营",
+    "protocols": [
+      "未统一标注"
+    ],
+    "lineTypes": [
+      "IEPL"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "美国",
+      "新加坡",
+      "韩国",
+      "东南亚"
+    ],
+    "subscriptionStatus": "unknown",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-invisible",
+    "brandSlug": "invisible",
+    "founded": 2024,
+    "foundedNote": "品牌资料记载 2024 年运营；旧摘要与详细表存在流量差异",
+    "protocols": [
+      "未标注"
+    ],
+    "lineTypes": [
+      "IPLC"
+    ],
+    "regions": [
+      "香港",
+      "日本",
+      "美国",
+      "新加坡",
+      "台湾"
+    ],
+    "subscriptionStatus": "unsupported",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-xiaoming-cloud",
+    "brandSlug": "xiaoming-cloud",
+    "founded": 2024,
+    "foundedNote": "品牌资料记载 2024 年运营",
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "内网穿透专线",
+      "三网优化"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "subscriptionStatus": "reported",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-worryfree",
+    "brandSlug": "worryfree",
+    "founded": 2025,
+    "foundedNote": "品牌资料记载 2025 年运营",
+    "protocols": [
+      "未标注"
+    ],
+    "lineTypes": [
+      "未统一标注"
+    ],
+    "regions": [
+      "香港",
+      "新加坡",
+      "日本",
+      "美国"
+    ],
+    "subscriptionStatus": "conflicted",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-v2tu",
+    "brandSlug": "v2tu",
+    "founded": 2023,
+    "foundedNote": "品牌资料记载 2023 年运营",
+    "protocols": [
+      "Trojan",
+      "IPLC"
+    ],
+    "lineTypes": [
+      "IPLC"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "subscriptionStatus": "unknown",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-firefly",
+    "brandSlug": "firefly",
+    "founded": null,
+    "foundedNote": "资料未提供开业年份",
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IPLC"
+    ],
+    "regions": [
+      "香港",
+      "新加坡",
+      "日本",
+      "美国"
+    ],
+    "subscriptionStatus": "unsupported",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-ermao",
+    "brandSlug": "ermao",
+    "founded": 2023,
+    "foundedNote": "品牌资料记载 2023 年运营",
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "subscriptionStatus": "unknown",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-yuzhou",
+    "brandSlug": "yuzhou",
+    "founded": null,
+    "foundedNote": "资料未提供开业年份",
+    "protocols": [
+      "VLESS（较早期资料）"
+    ],
+    "lineTypes": [
+      "三网优化",
+      "智能负载均衡"
+    ],
+    "regions": [
+      "未提供"
+    ],
+    "subscriptionStatus": "unknown",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-u1s1",
+    "brandSlug": "u1s1",
+    "founded": 2025,
+    "foundedNote": "品牌资料记载 2025 年运营",
+    "protocols": [
+      "未标注"
+    ],
+    "lineTypes": [
+      "IPLC"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "subscriptionStatus": "unknown",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-civet",
+    "brandSlug": "civet",
+    "founded": 2025,
+    "foundedNote": "品牌资料记载 2025 年运营；旧摘要与详细表存在价格差异",
+    "protocols": [
+      "未标注"
+    ],
+    "lineTypes": [
+      "未统一标注"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "美国",
+      "新加坡"
+    ],
+    "subscriptionStatus": "unsupported",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-jilian",
+    "brandSlug": "jilian",
+    "founded": 2024,
+    "foundedNote": "品牌资料记载 2024 年运营",
+    "protocols": [
+      "未标注"
+    ],
+    "lineTypes": [
+      "IEPL"
+    ],
+    "regions": [
+      "未提供"
+    ],
+    "subscriptionStatus": "conditional",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-guangnianti",
+    "brandSlug": "guangnianti",
+    "founded": 2025,
+    "foundedNote": "品牌资料记载 2025 年运营",
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL"
+    ],
+    "regions": [
+      "未提供"
+    ],
+    "subscriptionStatus": "reported",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-yifan",
+    "brandSlug": "yifan",
+    "founded": 2025,
+    "foundedNote": "品牌资料记载 2025 年运营",
+    "protocols": [
+      "Hysteria 2",
+      "VLESS-Reality",
+      "Shadowsocks"
+    ],
+    "lineTypes": [
+      "IEPL 物理专线"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "subscriptionStatus": "unknown",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-sogo",
+    "brandSlug": "sogo",
+    "founded": null,
+    "foundedNote": "资料未提供开业年份",
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL",
+      "BGP 优化"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "其他 10 个地区（资料概括）"
+    ],
+    "subscriptionStatus": "unsupported",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-kexin",
+    "brandSlug": "kexin",
+    "founded": 2024,
+    "foundedNote": "品牌资料记载 2024 年运营",
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL"
+    ],
+    "regions": [
+      "未提供"
+    ],
+    "subscriptionStatus": "conditional",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-sujie",
+    "brandSlug": "sujie",
+    "founded": 2024,
+    "foundedNote": "品牌资料记载 2024 年运营",
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL"
+    ],
+    "regions": [
+      "未提供"
+    ],
+    "subscriptionStatus": "reported",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-shanyue",
+    "brandSlug": "shanyue",
+    "founded": null,
+    "foundedNote": "资料未提供开业年份",
+    "protocols": [
+      "未标注"
+    ],
+    "lineTypes": [
+      "IPLC"
+    ],
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "subscriptionStatus": "unsupported",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-global",
+    "brandSlug": "global",
+    "founded": null,
+    "foundedNote": "资料未提供开业年份",
+    "protocols": [
+      "Trojan",
+      "Shadowsocks"
+    ],
+    "lineTypes": [
+      "IPLC",
+      "IEPL 中转"
+    ],
+    "regions": [
+      "全球 60+ 节点（资料概括）",
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "subscriptionStatus": "unsupported",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-shandianshu",
+    "brandSlug": "shandianshu",
+    "founded": 2024,
+    "foundedNote": "品牌资料记载 2024 年运营",
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL"
+    ],
+    "regions": [
+      "未提供"
+    ],
+    "subscriptionStatus": "reported",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-yunjiexian",
+    "brandSlug": "yunjiexian",
+    "founded": 2024,
+    "foundedNote": "品牌资料记载 2024 年运营",
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL"
+    ],
+    "regions": [
+      "未提供"
+    ],
+    "subscriptionStatus": "reported",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-liulian",
+    "brandSlug": "liulian",
+    "founded": 2024,
+    "foundedNote": "品牌资料记载 2024 年运营",
+    "protocols": [
+      "未统一提供"
+    ],
+    "lineTypes": [
+      "IEPL"
+    ],
+    "regions": [
+      "未提供"
+    ],
+    "subscriptionStatus": "reported",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-shenxing",
+    "brandSlug": "shenxing",
+    "founded": 2024,
+    "foundedNote": "品牌资料记载 2024 年运营",
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL"
+    ],
+    "regions": [
+      "未提供"
+    ],
+    "subscriptionStatus": "reported",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-huanqiuti",
+    "brandSlug": "huanqiuti",
+    "founded": 2024,
+    "foundedNote": "品牌资料记载 2024 年运营",
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL"
+    ],
+    "regions": [
+      "未提供"
+    ],
+    "subscriptionStatus": "reported",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-tiziyun",
+    "brandSlug": "tiziyun",
+    "founded": 2025,
+    "foundedNote": "品牌资料记载 2025 年运营",
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL"
+    ],
+    "regions": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国",
+      "台湾"
+    ],
+    "subscriptionStatus": "conditional",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-lingdong",
+    "brandSlug": "lingdong",
+    "founded": 2025,
+    "foundedNote": "历史资料记载 2025 年开业；档案状态 historical",
+    "protocols": [
+      "VLESS",
+      "Trojan（站点文案混提）"
+    ],
+    "lineTypes": [
+      "IEPL"
+    ],
+    "regions": [
+      "未提供完整地区清单"
+    ],
+    "subscriptionStatus": "unknown",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-wavenet",
+    "brandSlug": "wavenet",
+    "founded": null,
+    "foundedNote": "历史资料未提供开业年份",
+    "protocols": [
+      "未标注"
+    ],
+    "lineTypes": [
+      "IEPL"
+    ],
+    "regions": [
+      "未提供"
+    ],
+    "subscriptionStatus": "unknown",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "brandId": "brand-edgenova",
+    "brandSlug": "edgenova",
+    "founded": null,
+    "foundedNote": "历史资料未提供开业年份",
+    "protocols": [
+      "未标注"
+    ],
+    "lineTypes": [
+      "高速直连",
+      "IPLC",
+      "多线路自动分配"
+    ],
+    "regions": [
+      "未提供"
+    ],
+    "subscriptionStatus": "unknown",
+    "sources": [
+      "SRC-001"
+    ],
+    "observedAt": "2026-11-30",
+    "verifiedAt": "2026-11-30"
+  }
+]

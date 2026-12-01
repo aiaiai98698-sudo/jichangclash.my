@@ -1,0 +1,10 @@
+node_modules/
+.npm-cache/
+.vitepress/dist/
+.vitepress/cache/
+.vitepress/test-results/
+test-results/
+.screenshots/
+*.log
+.env
+.DS_Store

@@ -1,0 +1,228 @@
+keyword,keyword_type,intent,stage,priority,target_url,entity,cluster,commercial_value,status,search_volume,difficulty,gsc_impressions,gsc_clicks,last_updated
+机场 Clash,核心品牌词,导航/商业,认知,S,https://jichangclash.my/,机场 Clash,首页,高,published,,,,,2026-11-30
+Clash 机场,核心商业词,商业调查,考虑,S,https://jichangclash.my/recommend/clash,Clash 机场,机场推荐,高,published,,,,,2026-11-30
+Clash 机场推荐,核心商业词,商业调查,考虑,S,https://jichangclash.my/recommend/clash,Clash 机场,机场推荐,高,published,,,,,2026-11-30
+机场推荐,核心商业词,商业调查,考虑,S,https://jichangclash.my/recommend/,机场推荐,机场推荐,高,published,,,,,2026-11-30
+机场排行,核心商业词,商业调查,考虑,S,https://jichangclash.my/pricing/,机场排行,价格,高,published,,,,,2026-11-30
+性价比机场,商业词,商业调查,考虑,S,https://jichangclash.my/recommend/value,性价比机场,机场推荐,高,published,,,,,2026-11-30
+稳定机场,商业词,商业调查,考虑,S,https://jichangclash.my/recommend/stable,稳定机场,机场推荐,高,published,,,,,2026-11-30
+便宜机场,商业词,商业调查,考虑,S,https://jichangclash.my/recommend/budget,便宜机场,机场推荐,高,published,,,,,2026-11-30
+光速云,品牌词,品牌导航,认知,S,https://jichangclash.my/brands/guangsu,光速云,品牌,高,published,,,,,2026-11-30
+光速云评测,品牌词,商业调查,考虑,S,https://jichangclash.my/reviews/guangsu,光速云,评测,高,published,,,,,2026-11-30
+光速云套餐,品牌词,交易,决策,S,https://jichangclash.my/brands/guangsu,光速云,套餐,高,published,,,,,2026-11-30
+光速云 Clash,品牌+兼容词,问题解决,决策,S,https://jichangclash.my/brands/guangsu,光速云,兼容性,中,published,,,,,2026-11-30
+Clash Verge Rev,客户端词,信息,认知,A,https://jichangclash.my/clients/clash-verge-rev,Clash Verge Rev,客户端,低,published,,,,,2026-11-30
+Clash Meta,客户端词,信息,认知,A,https://jichangclash.my/brands/clash,Clash Meta,客户端,低,published,,,,,2026-11-30
+Mihomo,客户端词,信息,认知,A,https://jichangclash.my/clients/clash-verge-rev,Mihomo,客户端,低,published,,,,,2026-11-30
+FlClash,客户端词,信息,认知,A,https://jichangclash.my/clients/flclash,FlClash,客户端,低,published,,,,,2026-11-30
+Clash Mi,客户端词,信息,认知,A,https://jichangclash.my/clients/clash-mi,Clash Mi,客户端,低,published,,,,,2026-11-30
+Shadowrocket,客户端词,信息,认知,A,https://jichangclash.my/clients/shadowrocket,Shadowrocket,客户端,低,published,,,,,2026-11-30
+Clash 订阅教程,教程词,问题解决,考虑,A,https://jichangclash.my/guides/subscription,Clash 订阅,教程,低,published,,,,,2026-11-30
+机场订阅格式,教程词,问题解决,考虑,A,https://jichangclash.my/guides/subscription,订阅格式,教程,低,published,,,,,2026-11-30
+IEPL 机场,技术商业词,商业调查,考虑,A,https://jichangclash.my/recommend/dedicated,IEPL,线路,高,published,,,,,2026-11-30
+IPLC 机场,技术商业词,商业调查,考虑,A,https://jichangclash.my/lab/lines,IPLC,线路,中,published,,,,,2026-11-30
+年付机场,商业词,商业调查,考虑,A,https://jichangclash.my/pricing/yearly,年付,价格,高,published,,,,,2026-11-30
+不限时机场,商业词,商业调查,考虑,A,https://jichangclash.my/pricing/unlimited,不限时,价格,高,published,,,,,2026-11-30
+AI 办公机场,场景词,商业调查,考虑,A,https://jichangclash.my/guides/ai-streaming,AI 机场,场景,中,published,,,,,2026-11-30
+客户端兼容性,技术词,问题解决,决策,A,https://jichangclash.my/clients/compatibility,兼容性,兼容性,低,published,,,,,2026-11-30
+VPN 与网络加速器,知识词,信息,认知,A,https://jichangclash.my/guides/vpn-accelerator,VPN / 代理 / 加速器,教程,低,published,,,,,2026-11-30
+光速云,品牌词,品牌导航,认知,S,https://jichangclash.my/brands/guangsu,光速云,品牌,高,published,,,,,2026-11-30
+光速云评测,品牌评测词,商业调查,考虑,S,https://jichangclash.my/reviews/guangsu,光速云,评测,高,published,,,,,2026-11-30
+光速云套餐,品牌套餐词,交易,决策,S,https://jichangclash.my/brands/guangsu,光速云,套餐,高,published,,,,,2026-11-30
+光速云 Clash,品牌兼容词,问题解决,决策,A,https://jichangclash.my/brands/guangsu,光速云,兼容性,中,published,,,,,2026-11-30
+暮光加速,品牌词,品牌导航,认知,A,https://jichangclash.my/brands/twilight,暮光加速,品牌,高,published,,,,,2026-11-30
+暮光加速评测,品牌评测词,商业调查,考虑,A,https://jichangclash.my/reviews/twilight,暮光加速,评测,高,published,,,,,2026-11-30
+暮光加速套餐,品牌套餐词,交易,决策,A,https://jichangclash.my/brands/twilight,暮光加速,套餐,高,published,,,,,2026-11-30
+暮光加速 Clash,品牌兼容词,问题解决,决策,B,https://jichangclash.my/brands/twilight,暮光加速,兼容性,中,published,,,,,2026-11-30
+飞猫云,品牌词,品牌导航,认知,A,https://jichangclash.my/brands/flycat,飞猫云,品牌,高,published,,,,,2026-11-30
+飞猫云评测,品牌评测词,商业调查,考虑,A,https://jichangclash.my/reviews/flycat,飞猫云,评测,高,published,,,,,2026-11-30
+飞猫云套餐,品牌套餐词,交易,决策,A,https://jichangclash.my/brands/flycat,飞猫云,套餐,高,published,,,,,2026-11-30
+飞猫云 Clash,品牌兼容词,问题解决,决策,B,https://jichangclash.my/brands/flycat,飞猫云,兼容性,中,published,,,,,2026-11-30
+微风网络,品牌词,品牌导航,认知,A,https://jichangclash.my/brands/breezenet,微风网络,品牌,高,published,,,,,2026-11-30
+微风网络评测,品牌评测词,商业调查,考虑,A,https://jichangclash.my/reviews/breezenet,微风网络,评测,高,published,,,,,2026-11-30
+微风网络套餐,品牌套餐词,交易,决策,A,https://jichangclash.my/brands/breezenet,微风网络,套餐,高,published,,,,,2026-11-30
+微风网络 Clash,品牌兼容词,问题解决,决策,B,https://jichangclash.my/brands/breezenet,微风网络,兼容性,中,published,,,,,2026-11-30
+大佬云,品牌词,品牌导航,认知,A,https://jichangclash.my/brands/dalao,大佬云,品牌,高,published,,,,,2026-11-30
+大佬云评测,品牌评测词,商业调查,考虑,A,https://jichangclash.my/reviews/dalao,大佬云,评测,高,published,,,,,2026-11-30
+大佬云套餐,品牌套餐词,交易,决策,A,https://jichangclash.my/brands/dalao,大佬云,套餐,高,data-gap,,,,,2026-11-30
+大佬云 Clash,品牌兼容词,问题解决,决策,A,https://jichangclash.my/brands/dalao,大佬云,兼容性,中,published,,,,,2026-11-30
+星岛梦,品牌词,品牌导航,认知,A,https://jichangclash.my/brands/xingdaomeng,星岛梦,品牌,高,published,,,,,2026-11-30
+星岛梦评测,品牌评测词,商业调查,考虑,A,https://jichangclash.my/reviews/xingdaomeng,星岛梦,评测,高,published,,,,,2026-11-30
+星岛梦套餐,品牌套餐词,交易,决策,A,https://jichangclash.my/brands/xingdaomeng,星岛梦,套餐,高,published,,,,,2026-11-30
+星岛梦 Clash,品牌兼容词,问题解决,决策,B,https://jichangclash.my/brands/xingdaomeng,星岛梦,兼容性,中,published,,,,,2026-11-30
+隐形人,品牌词,品牌导航,认知,A,https://jichangclash.my/brands/invisible,隐形人,品牌,高,published,,,,,2026-11-30
+隐形人评测,品牌评测词,商业调查,考虑,A,https://jichangclash.my/reviews/invisible,隐形人,评测,高,published,,,,,2026-11-30
+隐形人套餐,品牌套餐词,交易,决策,A,https://jichangclash.my/brands/invisible,隐形人,套餐,高,published,,,,,2026-11-30
+隐形人 Clash,品牌兼容词,问题解决,决策,B,https://jichangclash.my/brands/invisible,隐形人,兼容性,中,published,,,,,2026-11-30
+小明 Cloud,品牌词,品牌导航,认知,A,https://jichangclash.my/brands/xiaoming-cloud,小明 Cloud,品牌,高,published,,,,,2026-11-30
+小明 Cloud评测,品牌评测词,商业调查,考虑,A,https://jichangclash.my/reviews/xiaoming-cloud,小明 Cloud,评测,高,published,,,,,2026-11-30
+小明 Cloud套餐,品牌套餐词,交易,决策,A,https://jichangclash.my/brands/xiaoming-cloud,小明 Cloud,套餐,高,published,,,,,2026-11-30
+小明 Cloud Clash,品牌兼容词,问题解决,决策,A,https://jichangclash.my/brands/xiaoming-cloud,小明 Cloud,兼容性,中,published,,,,,2026-11-30
+无忧链接,品牌词,品牌导航,认知,A,https://jichangclash.my/brands/worryfree,无忧链接,品牌,高,published,,,,,2026-11-30
+无忧链接评测,品牌评测词,商业调查,考虑,A,https://jichangclash.my/reviews/worryfree,无忧链接,评测,高,published,,,,,2026-11-30
+无忧链接套餐,品牌套餐词,交易,决策,A,https://jichangclash.my/brands/worryfree,无忧链接,套餐,高,published,,,,,2026-11-30
+无忧链接 Clash,品牌兼容词,问题解决,决策,B,https://jichangclash.my/brands/worryfree,无忧链接,兼容性,中,published,,,,,2026-11-30
+唯兔云,品牌词,品牌导航,认知,A,https://jichangclash.my/brands/v2tu,唯兔云,品牌,高,published,,,,,2026-11-30
+唯兔云评测,品牌评测词,商业调查,考虑,A,https://jichangclash.my/reviews/v2tu,唯兔云,评测,高,published,,,,,2026-11-30
+唯兔云套餐,品牌套餐词,交易,决策,A,https://jichangclash.my/brands/v2tu,唯兔云,套餐,高,published,,,,,2026-11-30
+唯兔云 Clash,品牌兼容词,问题解决,决策,B,https://jichangclash.my/brands/v2tu,唯兔云,兼容性,中,published,,,,,2026-11-30
+Firefly,品牌词,品牌导航,认知,A,https://jichangclash.my/brands/firefly,Firefly,品牌,高,published,,,,,2026-11-30
+Firefly评测,品牌评测词,商业调查,考虑,A,https://jichangclash.my/reviews/firefly,Firefly,评测,高,published,,,,,2026-11-30
+Firefly套餐,品牌套餐词,交易,决策,A,https://jichangclash.my/brands/firefly,Firefly,套餐,高,published,,,,,2026-11-30
+Firefly Clash,品牌兼容词,问题解决,决策,B,https://jichangclash.my/brands/firefly,Firefly,兼容性,中,published,,,,,2026-11-30
+二猫云,品牌词,品牌导航,认知,B,https://jichangclash.my/brands/ermao,二猫云,品牌,高,published,,,,,2026-11-30
+二猫云评测,品牌评测词,商业调查,考虑,B,https://jichangclash.my/brands/ermao,二猫云,评测,高,published,,,,,2026-11-30
+二猫云套餐,品牌套餐词,交易,决策,B,https://jichangclash.my/brands/ermao,二猫云,套餐,高,published,,,,,2026-11-30
+二猫云 Clash,品牌兼容词,问题解决,决策,B,https://jichangclash.my/brands/ermao,二猫云,兼容性,中,published,,,,,2026-11-30
+宇宙云,品牌词,品牌导航,认知,B,https://jichangclash.my/brands/yuzhou,宇宙云,品牌,高,published,,,,,2026-11-30
+宇宙云评测,品牌评测词,商业调查,考虑,B,https://jichangclash.my/brands/yuzhou,宇宙云,评测,高,published,,,,,2026-11-30
+宇宙云套餐,品牌套餐词,交易,决策,B,https://jichangclash.my/brands/yuzhou,宇宙云,套餐,高,data-gap,,,,,2026-11-30
+宇宙云 Clash,品牌兼容词,问题解决,决策,B,https://jichangclash.my/brands/yuzhou,宇宙云,兼容性,中,published,,,,,2026-11-30
+U1S1,品牌词,品牌导航,认知,B,https://jichangclash.my/brands/u1s1,U1S1,品牌,高,published,,,,,2026-11-30
+U1S1评测,品牌评测词,商业调查,考虑,B,https://jichangclash.my/brands/u1s1,U1S1,评测,高,published,,,,,2026-11-30
+U1S1套餐,品牌套餐词,交易,决策,B,https://jichangclash.my/brands/u1s1,U1S1,套餐,高,published,,,,,2026-11-30
+U1S1 Clash,品牌兼容词,问题解决,决策,B,https://jichangclash.my/brands/u1s1,U1S1,兼容性,中,published,,,,,2026-11-30
+灵猫网络,品牌词,品牌导航,认知,B,https://jichangclash.my/brands/civet,灵猫网络,品牌,高,published,,,,,2026-11-30
+灵猫网络评测,品牌评测词,商业调查,考虑,B,https://jichangclash.my/brands/civet,灵猫网络,评测,高,published,,,,,2026-11-30
+灵猫网络套餐,品牌套餐词,交易,决策,B,https://jichangclash.my/brands/civet,灵猫网络,套餐,高,published,,,,,2026-11-30
+灵猫网络 Clash,品牌兼容词,问题解决,决策,B,https://jichangclash.my/brands/civet,灵猫网络,兼容性,中,published,,,,,2026-11-30
+极连云,品牌词,品牌导航,认知,B,https://jichangclash.my/brands/jilian,极连云,品牌,高,published,,,,,2026-11-30
+极连云评测,品牌评测词,商业调查,考虑,B,https://jichangclash.my/brands/jilian,极连云,评测,高,published,,,,,2026-11-30
+极连云套餐,品牌套餐词,交易,决策,B,https://jichangclash.my/brands/jilian,极连云,套餐,高,data-gap,,,,,2026-11-30
+极连云 Clash,品牌兼容词,问题解决,决策,A,https://jichangclash.my/brands/jilian,极连云,兼容性,中,published,,,,,2026-11-30
+光年梯,品牌词,品牌导航,认知,B,https://jichangclash.my/brands/guangnianti,光年梯,品牌,高,published,,,,,2026-11-30
+光年梯评测,品牌评测词,商业调查,考虑,B,https://jichangclash.my/brands/guangnianti,光年梯,评测,高,published,,,,,2026-11-30
+光年梯套餐,品牌套餐词,交易,决策,B,https://jichangclash.my/brands/guangnianti,光年梯,套餐,高,data-gap,,,,,2026-11-30
+光年梯 Clash,品牌兼容词,问题解决,决策,A,https://jichangclash.my/brands/guangnianti,光年梯,兼容性,中,published,,,,,2026-11-30
+一翻云,品牌词,品牌导航,认知,B,https://jichangclash.my/brands/yifan,一翻云,品牌,高,published,,,,,2026-11-30
+一翻云评测,品牌评测词,商业调查,考虑,B,https://jichangclash.my/brands/yifan,一翻云,评测,高,published,,,,,2026-11-30
+一翻云套餐,品牌套餐词,交易,决策,B,https://jichangclash.my/brands/yifan,一翻云,套餐,高,published,,,,,2026-11-30
+一翻云 Clash,品牌兼容词,问题解决,决策,B,https://jichangclash.my/brands/yifan,一翻云,兼容性,中,published,,,,,2026-11-30
+SOGO云,品牌词,品牌导航,认知,B,https://jichangclash.my/brands/sogo,SOGO云,品牌,高,published,,,,,2026-11-30
+SOGO云评测,品牌评测词,商业调查,考虑,B,https://jichangclash.my/brands/sogo,SOGO云,评测,高,published,,,,,2026-11-30
+SOGO云套餐,品牌套餐词,交易,决策,B,https://jichangclash.my/brands/sogo,SOGO云,套餐,高,published,,,,,2026-11-30
+SOGO云 Clash,品牌兼容词,问题解决,决策,B,https://jichangclash.my/brands/sogo,SOGO云,兼容性,中,published,,,,,2026-11-30
+可信云,品牌词,品牌导航,认知,B,https://jichangclash.my/brands/kexin,可信云,品牌,高,published,,,,,2026-11-30
+可信云评测,品牌评测词,商业调查,考虑,B,https://jichangclash.my/brands/kexin,可信云,评测,高,published,,,,,2026-11-30
+可信云套餐,品牌套餐词,交易,决策,B,https://jichangclash.my/brands/kexin,可信云,套餐,高,data-gap,,,,,2026-11-30
+可信云 Clash,品牌兼容词,问题解决,决策,A,https://jichangclash.my/brands/kexin,可信云,兼容性,中,published,,,,,2026-11-30
+速界,品牌词,品牌导航,认知,B,https://jichangclash.my/brands/sujie,速界,品牌,高,published,,,,,2026-11-30
+速界评测,品牌评测词,商业调查,考虑,B,https://jichangclash.my/brands/sujie,速界,评测,高,published,,,,,2026-11-30
+速界套餐,品牌套餐词,交易,决策,B,https://jichangclash.my/brands/sujie,速界,套餐,高,data-gap,,,,,2026-11-30
+速界 Clash,品牌兼容词,问题解决,决策,A,https://jichangclash.my/brands/sujie,速界,兼容性,中,published,,,,,2026-11-30
+闪跃,品牌词,品牌导航,认知,B,https://jichangclash.my/brands/shanyue,闪跃,品牌,高,published,,,,,2026-11-30
+闪跃评测,品牌评测词,商业调查,考虑,B,https://jichangclash.my/brands/shanyue,闪跃,评测,高,published,,,,,2026-11-30
+闪跃套餐,品牌套餐词,交易,决策,B,https://jichangclash.my/brands/shanyue,闪跃,套餐,高,published,,,,,2026-11-30
+闪跃 Clash,品牌兼容词,问题解决,决策,B,https://jichangclash.my/brands/shanyue,闪跃,兼容性,中,published,,,,,2026-11-30
+全球云,品牌词,品牌导航,认知,B,https://jichangclash.my/brands/global,全球云,品牌,高,published,,,,,2026-11-30
+全球云评测,品牌评测词,商业调查,考虑,B,https://jichangclash.my/brands/global,全球云,评测,高,published,,,,,2026-11-30
+全球云套餐,品牌套餐词,交易,决策,B,https://jichangclash.my/brands/global,全球云,套餐,高,published,,,,,2026-11-30
+全球云 Clash,品牌兼容词,问题解决,决策,B,https://jichangclash.my/brands/global,全球云,兼容性,中,published,,,,,2026-11-30
+闪电鼠,品牌词,品牌导航,认知,B,https://jichangclash.my/brands/shandianshu,闪电鼠,品牌,高,published,,,,,2026-11-30
+闪电鼠评测,品牌评测词,商业调查,考虑,B,https://jichangclash.my/brands/shandianshu,闪电鼠,评测,高,published,,,,,2026-11-30
+闪电鼠套餐,品牌套餐词,交易,决策,B,https://jichangclash.my/brands/shandianshu,闪电鼠,套餐,高,data-gap,,,,,2026-11-30
+闪电鼠 Clash,品牌兼容词,问题解决,决策,A,https://jichangclash.my/brands/shandianshu,闪电鼠,兼容性,中,published,,,,,2026-11-30
+云界线,品牌词,品牌导航,认知,B,https://jichangclash.my/brands/yunjiexian,云界线,品牌,高,published,,,,,2026-11-30
+云界线评测,品牌评测词,商业调查,考虑,B,https://jichangclash.my/brands/yunjiexian,云界线,评测,高,published,,,,,2026-11-30
+云界线套餐,品牌套餐词,交易,决策,B,https://jichangclash.my/brands/yunjiexian,云界线,套餐,高,data-gap,,,,,2026-11-30
+云界线 Clash,品牌兼容词,问题解决,决策,A,https://jichangclash.my/brands/yunjiexian,云界线,兼容性,中,published,,,,,2026-11-30
+榴莲云,品牌词,品牌导航,认知,B,https://jichangclash.my/brands/liulian,榴莲云,品牌,高,published,,,,,2026-11-30
+榴莲云评测,品牌评测词,商业调查,考虑,B,https://jichangclash.my/brands/liulian,榴莲云,评测,高,published,,,,,2026-11-30
+榴莲云套餐,品牌套餐词,交易,决策,B,https://jichangclash.my/brands/liulian,榴莲云,套餐,高,data-gap,,,,,2026-11-30
+榴莲云 Clash,品牌兼容词,问题解决,决策,A,https://jichangclash.my/brands/liulian,榴莲云,兼容性,中,published,,,,,2026-11-30
+神行加速,品牌词,品牌导航,认知,B,https://jichangclash.my/brands/shenxing,神行加速,品牌,高,published,,,,,2026-11-30
+神行加速评测,品牌评测词,商业调查,考虑,B,https://jichangclash.my/brands/shenxing,神行加速,评测,高,published,,,,,2026-11-30
+神行加速套餐,品牌套餐词,交易,决策,B,https://jichangclash.my/brands/shenxing,神行加速,套餐,高,data-gap,,,,,2026-11-30
+神行加速 Clash,品牌兼容词,问题解决,决策,A,https://jichangclash.my/brands/shenxing,神行加速,兼容性,中,published,,,,,2026-11-30
+环球梯,品牌词,品牌导航,认知,B,https://jichangclash.my/brands/huanqiuti,环球梯,品牌,高,published,,,,,2026-11-30
+环球梯评测,品牌评测词,商业调查,考虑,B,https://jichangclash.my/brands/huanqiuti,环球梯,评测,高,published,,,,,2026-11-30
+环球梯套餐,品牌套餐词,交易,决策,B,https://jichangclash.my/brands/huanqiuti,环球梯,套餐,高,data-gap,,,,,2026-11-30
+环球梯 Clash,品牌兼容词,问题解决,决策,A,https://jichangclash.my/brands/huanqiuti,环球梯,兼容性,中,published,,,,,2026-11-30
+梯子云,品牌词,品牌导航,认知,B,https://jichangclash.my/brands/tiziyun,梯子云,品牌,高,published,,,,,2026-11-30
+梯子云评测,品牌评测词,商业调查,考虑,B,https://jichangclash.my/brands/tiziyun,梯子云,评测,高,published,,,,,2026-11-30
+梯子云套餐,品牌套餐词,交易,决策,B,https://jichangclash.my/brands/tiziyun,梯子云,套餐,高,data-gap,,,,,2026-11-30
+梯子云 Clash,品牌兼容词,问题解决,决策,A,https://jichangclash.my/brands/tiziyun,梯子云,兼容性,中,published,,,,,2026-11-30
+灵动云,品牌词,品牌导航,认知,B,https://jichangclash.my/brands/lingdong,灵动云,品牌,低,published,,,,,2026-11-30
+灵动云评测,品牌评测词,商业调查,考虑,B,https://jichangclash.my/brands/lingdong,灵动云,评测,高,published,,,,,2026-11-30
+灵动云套餐,品牌套餐词,交易,决策,B,https://jichangclash.my/brands/lingdong,灵动云,套餐,高,published,,,,,2026-11-30
+灵动云 Clash,品牌兼容词,问题解决,决策,B,https://jichangclash.my/brands/lingdong,灵动云,兼容性,中,published,,,,,2026-11-30
+浪网,品牌词,品牌导航,认知,B,https://jichangclash.my/brands/wavenet,浪网,品牌,低,published,,,,,2026-11-30
+浪网评测,品牌评测词,商业调查,考虑,B,https://jichangclash.my/brands/wavenet,浪网,评测,高,published,,,,,2026-11-30
+浪网套餐,品牌套餐词,交易,决策,B,https://jichangclash.my/brands/wavenet,浪网,套餐,高,published,,,,,2026-11-30
+浪网 Clash,品牌兼容词,问题解决,决策,B,https://jichangclash.my/brands/wavenet,浪网,兼容性,中,published,,,,,2026-11-30
+边缘节点 EdgeNova,品牌词,品牌导航,认知,B,https://jichangclash.my/brands/edgenova,边缘节点 EdgeNova,品牌,低,published,,,,,2026-11-30
+边缘节点 EdgeNova评测,品牌评测词,商业调查,考虑,B,https://jichangclash.my/brands/edgenova,边缘节点 EdgeNova,评测,高,published,,,,,2026-11-30
+边缘节点 EdgeNova套餐,品牌套餐词,交易,决策,B,https://jichangclash.my/brands/edgenova,边缘节点 EdgeNova,套餐,高,published,,,,,2026-11-30
+边缘节点 EdgeNova Clash,品牌兼容词,问题解决,决策,B,https://jichangclash.my/brands/edgenova,边缘节点 EdgeNova,兼容性,中,published,,,,,2026-11-30
+Clash Verge Rev 下载,客户端下载词,导航,认知,A,https://jichangclash.my/clients/clash-verge-rev,Clash Verge Rev,客户端,低,published,,,,,2026-11-30
+Clash Verge Rev 教程,客户端教程词,问题解决,考虑,A,https://jichangclash.my/clients/clash-verge-rev,Clash Verge Rev,客户端,低,published,,,,,2026-11-30
+Clash Verge Rev 订阅,客户端订阅词,问题解决,决策,B,https://jichangclash.my/clients/clash-verge-rev,Clash Verge Rev,客户端,低,published,,,,,2026-11-30
+v2rayN 下载,客户端下载词,导航,认知,A,https://jichangclash.my/clients/v2rayn,v2rayN,客户端,低,published,,,,,2026-11-30
+v2rayN 教程,客户端教程词,问题解决,考虑,A,https://jichangclash.my/clients/v2rayn,v2rayN,客户端,低,published,,,,,2026-11-30
+v2rayN 订阅,客户端订阅词,问题解决,决策,B,https://jichangclash.my/clients/v2rayn,v2rayN,客户端,低,published,,,,,2026-11-30
+FlClash 下载,客户端下载词,导航,认知,A,https://jichangclash.my/clients/flclash,FlClash,客户端,低,published,,,,,2026-11-30
+FlClash 教程,客户端教程词,问题解决,考虑,A,https://jichangclash.my/clients/flclash,FlClash,客户端,低,published,,,,,2026-11-30
+FlClash 订阅,客户端订阅词,问题解决,决策,B,https://jichangclash.my/clients/flclash,FlClash,客户端,低,published,,,,,2026-11-30
+Clash Nyanpasu 下载,客户端下载词,导航,认知,A,https://jichangclash.my/clients/clash-nyanpasu,Clash Nyanpasu,客户端,低,published,,,,,2026-11-30
+Clash Nyanpasu 教程,客户端教程词,问题解决,考虑,A,https://jichangclash.my/clients/clash-nyanpasu,Clash Nyanpasu,客户端,低,published,,,,,2026-11-30
+Clash Nyanpasu 订阅,客户端订阅词,问题解决,决策,B,https://jichangclash.my/clients/clash-nyanpasu,Clash Nyanpasu,客户端,低,published,,,,,2026-11-30
+Hiddify 下载,客户端下载词,导航,认知,A,https://jichangclash.my/clients/hiddify,Hiddify,客户端,低,published,,,,,2026-11-30
+Hiddify 教程,客户端教程词,问题解决,考虑,A,https://jichangclash.my/clients/hiddify,Hiddify,客户端,低,published,,,,,2026-11-30
+Hiddify 订阅,客户端订阅词,问题解决,决策,B,https://jichangclash.my/clients/hiddify,Hiddify,客户端,低,published,,,,,2026-11-30
+Karing 下载,客户端下载词,导航,认知,A,https://jichangclash.my/clients/karing,Karing,客户端,低,published,,,,,2026-11-30
+Karing 教程,客户端教程词,问题解决,考虑,A,https://jichangclash.my/clients/karing,Karing,客户端,低,published,,,,,2026-11-30
+Karing 订阅,客户端订阅词,问题解决,决策,B,https://jichangclash.my/clients/karing,Karing,客户端,低,published,,,,,2026-11-30
+Clash Mi 下载,客户端下载词,导航,认知,A,https://jichangclash.my/clients/clash-mi,Clash Mi,客户端,低,published,,,,,2026-11-30
+Clash Mi 教程,客户端教程词,问题解决,考虑,A,https://jichangclash.my/clients/clash-mi,Clash Mi,客户端,低,published,,,,,2026-11-30
+Clash Mi 订阅,客户端订阅词,问题解决,决策,B,https://jichangclash.my/clients/clash-mi,Clash Mi,客户端,低,published,,,,,2026-11-30
+Mihomo Party 下载,客户端下载词,导航,认知,A,https://jichangclash.my/clients/mihomo-party,Mihomo Party,客户端,低,published,,,,,2026-11-30
+Mihomo Party 教程,客户端教程词,问题解决,考虑,A,https://jichangclash.my/clients/mihomo-party,Mihomo Party,客户端,低,published,,,,,2026-11-30
+Mihomo Party 订阅,客户端订阅词,问题解决,决策,B,https://jichangclash.my/clients/mihomo-party,Mihomo Party,客户端,低,published,,,,,2026-11-30
+v2rayNG 下载,客户端下载词,导航,认知,A,https://jichangclash.my/clients/v2rayng,v2rayNG,客户端,低,published,,,,,2026-11-30
+v2rayNG 教程,客户端教程词,问题解决,考虑,A,https://jichangclash.my/clients/v2rayng,v2rayNG,客户端,低,published,,,,,2026-11-30
+v2rayNG 订阅,客户端订阅词,问题解决,决策,B,https://jichangclash.my/clients/v2rayng,v2rayNG,客户端,低,published,,,,,2026-11-30
+Clash Meta for Android 下载,客户端下载词,导航,认知,A,https://jichangclash.my/clients/clash-meta-for-android,Clash Meta for Android,客户端,低,published,,,,,2026-11-30
+Clash Meta for Android 教程,客户端教程词,问题解决,考虑,A,https://jichangclash.my/clients/clash-meta-for-android,Clash Meta for Android,客户端,低,published,,,,,2026-11-30
+Clash Meta for Android 订阅,客户端订阅词,问题解决,决策,B,https://jichangclash.my/clients/clash-meta-for-android,Clash Meta for Android,客户端,低,published,,,,,2026-11-30
+NekoBox for Android 下载,客户端下载词,导航,认知,A,https://jichangclash.my/clients/nekobox,NekoBox for Android,客户端,低,published,,,,,2026-11-30
+NekoBox for Android 教程,客户端教程词,问题解决,考虑,A,https://jichangclash.my/clients/nekobox,NekoBox for Android,客户端,低,published,,,,,2026-11-30
+NekoBox for Android 订阅,客户端订阅词,问题解决,决策,B,https://jichangclash.my/clients/nekobox,NekoBox for Android,客户端,低,published,,,,,2026-11-30
+sing-box 下载,客户端下载词,导航,认知,A,https://jichangclash.my/clients/sing-box,sing-box,客户端,低,published,,,,,2026-11-30
+sing-box 教程,客户端教程词,问题解决,考虑,A,https://jichangclash.my/clients/sing-box,sing-box,客户端,低,published,,,,,2026-11-30
+sing-box 订阅,客户端订阅词,问题解决,决策,B,https://jichangclash.my/clients/sing-box,sing-box,客户端,低,published,,,,,2026-11-30
+Shadowrocket 下载,客户端下载词,导航,认知,A,https://jichangclash.my/clients/shadowrocket,Shadowrocket,客户端,低,published,,,,,2026-11-30
+Shadowrocket 教程,客户端教程词,问题解决,考虑,A,https://jichangclash.my/clients/shadowrocket,Shadowrocket,客户端,低,published,,,,,2026-11-30
+Shadowrocket 订阅,客户端订阅词,问题解决,决策,B,https://jichangclash.my/clients/shadowrocket,Shadowrocket,客户端,低,published,,,,,2026-11-30
+Stash 下载,客户端下载词,导航,认知,A,https://jichangclash.my/clients/stash,Stash,客户端,低,published,,,,,2026-11-30
+Stash 教程,客户端教程词,问题解决,考虑,A,https://jichangclash.my/clients/stash,Stash,客户端,低,published,,,,,2026-11-30
+Stash 订阅,客户端订阅词,问题解决,决策,B,https://jichangclash.my/clients/stash,Stash,客户端,低,published,,,,,2026-11-30
+Quantumult X 下载,客户端下载词,导航,认知,A,https://jichangclash.my/clients/quantumult-x,Quantumult X,客户端,低,published,,,,,2026-11-30
+Quantumult X 教程,客户端教程词,问题解决,考虑,A,https://jichangclash.my/clients/quantumult-x,Quantumult X,客户端,低,published,,,,,2026-11-30
+Quantumult X 订阅,客户端订阅词,问题解决,决策,B,https://jichangclash.my/clients/quantumult-x,Quantumult X,客户端,低,published,,,,,2026-11-30
+Surge 5 / Surge Mac 下载,客户端下载词,导航,认知,A,https://jichangclash.my/clients/surge,Surge 5 / Surge Mac,客户端,低,published,,,,,2026-11-30
+Surge 5 / Surge Mac 教程,客户端教程词,问题解决,考虑,A,https://jichangclash.my/clients/surge,Surge 5 / Surge Mac,客户端,低,published,,,,,2026-11-30
+Surge 5 / Surge Mac 订阅,客户端订阅词,问题解决,决策,B,https://jichangclash.my/clients/surge,Surge 5 / Surge Mac,客户端,低,published,,,,,2026-11-30
+Streisand 下载,客户端下载词,导航,认知,A,https://jichangclash.my/clients/streisand,Streisand,客户端,低,published,,,,,2026-11-30
+Streisand 教程,客户端教程词,问题解决,考虑,A,https://jichangclash.my/clients/streisand,Streisand,客户端,低,published,,,,,2026-11-30
+Streisand 订阅,客户端订阅词,问题解决,决策,B,https://jichangclash.my/clients/streisand,Streisand,客户端,低,published,,,,,2026-11-30
+Potatso 下载,客户端下载词,导航,认知,A,https://jichangclash.my/clients/potatso,Potatso,客户端,低,published,,,,,2026-11-30
+Potatso 教程,客户端教程词,问题解决,考虑,A,https://jichangclash.my/clients/potatso,Potatso,客户端,低,published,,,,,2026-11-30
+Potatso 订阅,客户端订阅词,问题解决,决策,B,https://jichangclash.my/clients/potatso,Potatso,客户端,低,published,,,,,2026-11-30
+OneClick 下载,客户端下载词,导航,认知,A,https://jichangclash.my/clients/oneclick,OneClick,客户端,低,data-gap,,,,,2026-11-30
+OneClick 教程,客户端教程词,问题解决,考虑,A,https://jichangclash.my/clients/oneclick,OneClick,客户端,低,published,,,,,2026-11-30
+OneClick 订阅,客户端订阅词,问题解决,决策,B,https://jichangclash.my/clients/oneclick,OneClick,客户端,低,published,,,,,2026-11-30
+v2rayA 下载,客户端下载词,导航,认知,A,https://jichangclash.my/clients/v2raya,v2rayA,客户端,低,published,,,,,2026-11-30
+v2rayA 教程,客户端教程词,问题解决,考虑,A,https://jichangclash.my/clients/v2raya,v2rayA,客户端,低,published,,,,,2026-11-30
+v2rayA 订阅,客户端订阅词,问题解决,决策,B,https://jichangclash.my/clients/v2raya,v2rayA,客户端,低,published,,,,,2026-11-30
+OpenClash 下载,客户端下载词,导航,认知,A,https://jichangclash.my/clients/openclash,OpenClash,客户端,低,published,,,,,2026-11-30
+OpenClash 教程,客户端教程词,问题解决,考虑,A,https://jichangclash.my/clients/openclash,OpenClash,客户端,低,published,,,,,2026-11-30
+OpenClash 订阅,客户端订阅词,问题解决,决策,B,https://jichangclash.my/clients/openclash,OpenClash,客户端,低,published,,,,,2026-11-30
+PassWall2 下载,客户端下载词,导航,认知,A,https://jichangclash.my/clients/passwall2,PassWall2,客户端,低,published,,,,,2026-11-30
+PassWall2 教程,客户端教程词,问题解决,考虑,A,https://jichangclash.my/clients/passwall2,PassWall2,客户端,低,published,,,,,2026-11-30
+PassWall2 订阅,客户端订阅词,问题解决,决策,B,https://jichangclash.my/clients/passwall2,PassWall2,客户端,低,published,,,,,2026-11-30
+Nikki 下载,客户端下载词,导航,认知,A,https://jichangclash.my/clients/nikki,Nikki,客户端,低,published,,,,,2026-11-30
+Nikki 教程,客户端教程词,问题解决,考虑,A,https://jichangclash.my/clients/nikki,Nikki,客户端,低,published,,,,,2026-11-30
+Nikki 订阅,客户端订阅词,问题解决,决策,B,https://jichangclash.my/clients/nikki,Nikki,客户端,低,published,,,,,2026-11-30
+HomeProxy 下载,客户端下载词,导航,认知,A,https://jichangclash.my/clients/homeproxy,HomeProxy,客户端,低,published,,,,,2026-11-30
+HomeProxy 教程,客户端教程词,问题解决,考虑,A,https://jichangclash.my/clients/homeproxy,HomeProxy,客户端,低,published,,,,,2026-11-30
+HomeProxy 订阅,客户端订阅词,问题解决,决策,B,https://jichangclash.my/clients/homeproxy,HomeProxy,客户端,低,published,,,,,2026-11-30

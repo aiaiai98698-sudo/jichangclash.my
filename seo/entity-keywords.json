@@ -1,0 +1,1675 @@
+{
+  "updated": "2026-11-30",
+  "brands": [
+    {
+      "id": "brand-guangsu",
+      "name": "光速云",
+      "slug": "guangsu",
+      "type": "AirportBrand",
+      "aliases": [
+        "光速云机场",
+        "Guangsu"
+      ],
+      "relations": {
+        "plans": [
+          "guangsu-plan-001",
+          "guangsu-plan-002",
+          "guangsu-plan-003",
+          "guangsu-plan-004",
+          "guangsu-plan-005",
+          "guangsu-plan-006",
+          "guangsu-plan-007"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "lines": [
+          "IEPL",
+          "IPLC",
+          "BGP 三网优化"
+        ],
+        "clients": [
+          "clash-verge-rev",
+          "shadowrocket",
+          "self"
+        ],
+        "related": [
+          "twilight",
+          "flycat",
+          "breezenet",
+          "xiaoming-cloud",
+          "xingdaomeng"
+        ]
+      }
+    },
+    {
+      "id": "brand-twilight",
+      "name": "暮光加速",
+      "slug": "twilight",
+      "type": "AirportBrand",
+      "aliases": [
+        "暮光",
+        "Twilight"
+      ],
+      "relations": {
+        "plans": [
+          "twilight-plan-008",
+          "twilight-plan-009",
+          "twilight-plan-010",
+          "twilight-plan-011",
+          "twilight-plan-012",
+          "twilight-plan-013",
+          "twilight-plan-014",
+          "twilight-plan-015",
+          "twilight-plan-016"
+        ],
+        "protocols": [
+          "未统一标注"
+        ],
+        "lines": [
+          "BGP 智能调度",
+          "专线级出口"
+        ],
+        "clients": [],
+        "related": [
+          "guangsu",
+          "flycat",
+          "xiaoming-cloud",
+          "breezenet"
+        ]
+      }
+    },
+    {
+      "id": "brand-flycat",
+      "name": "飞猫云",
+      "slug": "flycat",
+      "type": "AirportBrand",
+      "aliases": [
+        "飞猫",
+        "FlyCat"
+      ],
+      "relations": {
+        "plans": [
+          "flycat-plan-017",
+          "flycat-plan-018",
+          "flycat-plan-019",
+          "flycat-plan-020",
+          "flycat-plan-021",
+          "flycat-plan-022",
+          "flycat-plan-023"
+        ],
+        "protocols": [
+          "未统一标注"
+        ],
+        "lines": [
+          "未统一标注"
+        ],
+        "clients": [
+          "self"
+        ],
+        "related": [
+          "guangsu",
+          "twilight",
+          "worryfree",
+          "invisible"
+        ]
+      }
+    },
+    {
+      "id": "brand-breezenet",
+      "name": "微风网络",
+      "slug": "breezenet",
+      "type": "AirportBrand",
+      "aliases": [
+        "微风",
+        "BreezeNet"
+      ],
+      "relations": {
+        "plans": [
+          "breezenet-plan-024",
+          "breezenet-plan-025",
+          "breezenet-plan-026",
+          "breezenet-plan-027",
+          "breezenet-plan-028",
+          "breezenet-plan-029"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "lines": [
+          "IEPL"
+        ],
+        "clients": [],
+        "related": [
+          "guangsu",
+          "twilight",
+          "xiaoming-cloud",
+          "v2tu"
+        ]
+      }
+    },
+    {
+      "id": "brand-dalao",
+      "name": "大佬云",
+      "slug": "dalao",
+      "type": "AirportBrand",
+      "aliases": [
+        "大佬",
+        "Dalao"
+      ],
+      "relations": {
+        "plans": [],
+        "protocols": [
+          "VLESS"
+        ],
+        "lines": [
+          "IEPL"
+        ],
+        "clients": [
+          "clash-verge-rev",
+          "self"
+        ],
+        "related": [
+          "shandianshu",
+          "yunjiexian",
+          "liulian",
+          "huanqiuti"
+        ]
+      }
+    },
+    {
+      "id": "brand-xingdaomeng",
+      "name": "星岛梦",
+      "slug": "xingdaomeng",
+      "type": "AirportBrand",
+      "aliases": [
+        "星岛",
+        "Xingdaomeng"
+      ],
+      "relations": {
+        "plans": [
+          "xingdaomeng-plan-030",
+          "xingdaomeng-plan-031",
+          "xingdaomeng-plan-032",
+          "xingdaomeng-plan-033",
+          "xingdaomeng-plan-034",
+          "xingdaomeng-plan-035",
+          "xingdaomeng-plan-036",
+          "xingdaomeng-plan-037",
+          "xingdaomeng-plan-038"
+        ],
+        "protocols": [
+          "未统一标注"
+        ],
+        "lines": [
+          "IEPL"
+        ],
+        "clients": [],
+        "related": [
+          "guangsu",
+          "twilight",
+          "invisible",
+          "v2tu"
+        ]
+      }
+    },
+    {
+      "id": "brand-invisible",
+      "name": "隐形人",
+      "slug": "invisible",
+      "type": "AirportBrand",
+      "aliases": [
+        "隐形人机场",
+        "Invisible Man"
+      ],
+      "relations": {
+        "plans": [
+          "invisible-plan-039",
+          "invisible-plan-040",
+          "invisible-plan-041",
+          "invisible-plan-042",
+          "invisible-plan-043",
+          "invisible-plan-044",
+          "invisible-plan-045",
+          "invisible-plan-046",
+          "invisible-plan-047"
+        ],
+        "protocols": [
+          "未标注"
+        ],
+        "lines": [
+          "IPLC"
+        ],
+        "clients": [
+          "self"
+        ],
+        "related": [
+          "flycat",
+          "sogo",
+          "firefly",
+          "shanyue"
+        ]
+      }
+    },
+    {
+      "id": "brand-xiaoming-cloud",
+      "name": "小明 Cloud",
+      "slug": "xiaoming-cloud",
+      "type": "AirportBrand",
+      "aliases": [
+        "小明云",
+        "Xiaoming Cloud",
+        "小明"
+      ],
+      "relations": {
+        "plans": [
+          "xiaoming-cloud-plan-048",
+          "xiaoming-cloud-plan-049",
+          "xiaoming-cloud-plan-050",
+          "xiaoming-cloud-plan-051",
+          "xiaoming-cloud-plan-052"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "lines": [
+          "内网穿透专线",
+          "三网优化"
+        ],
+        "clients": [
+          "clash-verge-rev",
+          "shadowrocket"
+        ],
+        "related": [
+          "guangsu",
+          "flycat",
+          "breezenet",
+          "twilight"
+        ]
+      }
+    },
+    {
+      "id": "brand-worryfree",
+      "name": "无忧链接",
+      "slug": "worryfree",
+      "type": "AirportBrand",
+      "aliases": [
+        "无忧",
+        "WorryFree"
+      ],
+      "relations": {
+        "plans": [
+          "worryfree-plan-053",
+          "worryfree-plan-054",
+          "worryfree-plan-055",
+          "worryfree-plan-056",
+          "worryfree-plan-057",
+          "worryfree-plan-058",
+          "worryfree-plan-059"
+        ],
+        "protocols": [
+          "未标注"
+        ],
+        "lines": [
+          "未统一标注"
+        ],
+        "clients": [
+          "self"
+        ],
+        "related": [
+          "flycat",
+          "invisible",
+          "v2tu",
+          "guangsu"
+        ]
+      }
+    },
+    {
+      "id": "brand-v2tu",
+      "name": "唯兔云",
+      "slug": "v2tu",
+      "type": "AirportBrand",
+      "aliases": [
+        "唯兔",
+        "V2Tu"
+      ],
+      "relations": {
+        "plans": [
+          "v2tu-plan-060",
+          "v2tu-plan-061",
+          "v2tu-plan-062",
+          "v2tu-plan-063",
+          "v2tu-plan-064",
+          "v2tu-plan-065",
+          "v2tu-plan-066",
+          "v2tu-plan-067",
+          "v2tu-plan-068",
+          "v2tu-plan-069"
+        ],
+        "protocols": [
+          "Trojan",
+          "IPLC"
+        ],
+        "lines": [
+          "IPLC"
+        ],
+        "clients": [],
+        "related": [
+          "guangsu",
+          "breezenet",
+          "xingdaomeng",
+          "worryfree"
+        ]
+      }
+    },
+    {
+      "id": "brand-firefly",
+      "name": "Firefly",
+      "slug": "firefly",
+      "type": "AirportBrand",
+      "aliases": [
+        "萤火虫",
+        "Firefly 机场"
+      ],
+      "relations": {
+        "plans": [
+          "firefly-plan-070",
+          "firefly-plan-071",
+          "firefly-plan-072",
+          "firefly-plan-073",
+          "firefly-plan-074",
+          "firefly-plan-075",
+          "firefly-plan-076",
+          "firefly-plan-077",
+          "firefly-plan-078",
+          "firefly-plan-079",
+          "firefly-plan-080",
+          "firefly-plan-081",
+          "firefly-plan-082",
+          "firefly-plan-083",
+          "firefly-plan-084",
+          "firefly-plan-085",
+          "firefly-plan-086",
+          "firefly-plan-087",
+          "firefly-plan-088",
+          "firefly-plan-089",
+          "firefly-plan-090",
+          "firefly-plan-091",
+          "firefly-plan-092",
+          "firefly-plan-093",
+          "firefly-plan-094",
+          "firefly-plan-095"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "lines": [
+          "IPLC"
+        ],
+        "clients": [
+          "self"
+        ],
+        "related": [
+          "invisible",
+          "sogo",
+          "shanyue",
+          "flycat"
+        ]
+      }
+    },
+    {
+      "id": "brand-ermao",
+      "name": "二猫云",
+      "slug": "ermao",
+      "type": "AirportBrand",
+      "aliases": [
+        "二猫",
+        "Ermao"
+      ],
+      "relations": {
+        "plans": [
+          "ermao-plan-096",
+          "ermao-plan-097",
+          "ermao-plan-098",
+          "ermao-plan-099",
+          "ermao-plan-100",
+          "ermao-plan-101"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "lines": [
+          "IEPL"
+        ],
+        "clients": [
+          "self"
+        ],
+        "related": [
+          "guangsu",
+          "twilight",
+          "civet",
+          "sogo"
+        ]
+      }
+    },
+    {
+      "id": "brand-yuzhou",
+      "name": "宇宙云",
+      "slug": "yuzhou",
+      "type": "AirportBrand",
+      "aliases": [
+        "宇宙",
+        "Yuzhou"
+      ],
+      "relations": {
+        "plans": [],
+        "protocols": [
+          "VLESS（较早期资料）"
+        ],
+        "lines": [
+          "三网优化",
+          "智能负载均衡"
+        ],
+        "clients": [],
+        "related": [
+          "u1s1",
+          "jilian",
+          "kexin"
+        ]
+      }
+    },
+    {
+      "id": "brand-u1s1",
+      "name": "U1S1",
+      "slug": "u1s1",
+      "type": "AirportBrand",
+      "aliases": [
+        "U1S1 机场"
+      ],
+      "relations": {
+        "plans": [
+          "u1s1-plan-102",
+          "u1s1-plan-103",
+          "u1s1-plan-104",
+          "u1s1-plan-105",
+          "u1s1-plan-106"
+        ],
+        "protocols": [
+          "未标注"
+        ],
+        "lines": [
+          "IPLC"
+        ],
+        "clients": [],
+        "related": [
+          "twilight",
+          "guangsu",
+          "sujie",
+          "kexin"
+        ]
+      }
+    },
+    {
+      "id": "brand-civet",
+      "name": "灵猫网络",
+      "slug": "civet",
+      "type": "AirportBrand",
+      "aliases": [
+        "灵猫",
+        "Civet"
+      ],
+      "relations": {
+        "plans": [
+          "civet-plan-107",
+          "civet-plan-108",
+          "civet-plan-109",
+          "civet-plan-110",
+          "civet-plan-111",
+          "civet-plan-112"
+        ],
+        "protocols": [
+          "未标注"
+        ],
+        "lines": [
+          "未统一标注"
+        ],
+        "clients": [
+          "self"
+        ],
+        "related": [
+          "invisible",
+          "sogo",
+          "flycat",
+          "ermao"
+        ]
+      }
+    },
+    {
+      "id": "brand-jilian",
+      "name": "极连云",
+      "slug": "jilian",
+      "type": "AirportBrand",
+      "aliases": [
+        "极连",
+        "Jilian"
+      ],
+      "relations": {
+        "plans": [],
+        "protocols": [
+          "未标注"
+        ],
+        "lines": [
+          "IEPL"
+        ],
+        "clients": [
+          "clash-verge-rev",
+          "self"
+        ],
+        "related": [
+          "guangnianti",
+          "kexin",
+          "sujie"
+        ]
+      }
+    },
+    {
+      "id": "brand-guangnianti",
+      "name": "光年梯",
+      "slug": "guangnianti",
+      "type": "AirportBrand",
+      "aliases": [
+        "光年",
+        "GNT"
+      ],
+      "relations": {
+        "plans": [],
+        "protocols": [
+          "VLESS"
+        ],
+        "lines": [
+          "IEPL"
+        ],
+        "clients": [
+          "clash-verge-rev",
+          "self"
+        ],
+        "related": [
+          "jilian",
+          "kexin",
+          "sujie"
+        ]
+      }
+    },
+    {
+      "id": "brand-yifan",
+      "name": "一翻云",
+      "slug": "yifan",
+      "type": "AirportBrand",
+      "aliases": [
+        "一翻",
+        "1Fly"
+      ],
+      "relations": {
+        "plans": [
+          "yifan-plan-113",
+          "yifan-plan-114",
+          "yifan-plan-115",
+          "yifan-plan-116",
+          "yifan-plan-117",
+          "yifan-plan-118",
+          "yifan-plan-119",
+          "yifan-plan-120"
+        ],
+        "protocols": [
+          "Hysteria 2",
+          "VLESS-Reality",
+          "Shadowsocks"
+        ],
+        "lines": [
+          "IEPL 物理专线"
+        ],
+        "clients": [],
+        "related": [
+          "sujie",
+          "kexin",
+          "guangsu"
+        ]
+      }
+    },
+    {
+      "id": "brand-sogo",
+      "name": "SOGO云",
+      "slug": "sogo",
+      "type": "AirportBrand",
+      "aliases": [
+        "SOGO",
+        "搜狗云（非官方）"
+      ],
+      "relations": {
+        "plans": [
+          "sogo-plan-121",
+          "sogo-plan-122",
+          "sogo-plan-123",
+          "sogo-plan-124",
+          "sogo-plan-125",
+          "sogo-plan-126",
+          "sogo-plan-127",
+          "sogo-plan-128",
+          "sogo-plan-129"
+        ],
+        "protocols": [
+          "VLESS"
+        ],
+        "lines": [
+          "IEPL",
+          "BGP 优化"
+        ],
+        "clients": [
+          "self"
+        ],
+        "related": [
+          "invisible",
+          "civet",
+          "shanyue",
+          "ermao"
+        ]
+      }
+    },
+    {
+      "id": "brand-kexin",
+      "name": "可信云",
+      "slug": "kexin",
+      "type": "AirportBrand",
+      "aliases": [
+        "可信",
+        "Kexin"
+      ],
+      "relations": {
+        "plans": [],
+        "protocols": [
+          "VLESS"
+        ],
+        "lines": [
+          "IEPL"
+        ],
+        "clients": [
+          "clash-verge-rev"
+        ],
+        "related": [
+          "sogo",
+          "sujie",
+          "jilian",
+          "guangnianti"
+        ]
+      }
+    },
+    {
+      "id": "brand-sujie",
+      "name": "速界",
+      "slug": "sujie",
+      "type": "AirportBrand",
+      "aliases": [
+        "速界机场",
+        "SpeedWorld"
+      ],
+      "relations": {
+        "plans": [],
+        "protocols": [
+          "VLESS"
+        ],
+        "lines": [
+          "IEPL"
+        ],
+        "clients": [
+          "clash-verge-rev",
+          "self"
+        ],
+        "related": [
+          "kexin",
+          "sogo",
+          "yifan",
+          "guangsu"
+        ]
+      }
+    },
+    {
+      "id": "brand-shanyue",
+      "name": "闪跃",
+      "slug": "shanyue",
+      "type": "AirportBrand",
+      "aliases": [
+        "闪跃机场",
+        "FlashLeap"
+      ],
+      "relations": {
+        "plans": [
+          "shanyue-plan-130",
+          "shanyue-plan-131",
+          "shanyue-plan-132",
+          "shanyue-plan-133",
+          "shanyue-plan-134"
+        ],
+        "protocols": [
+          "未标注"
+        ],
+        "lines": [
+          "IPLC"
+        ],
+        "clients": [
+          "self"
+        ],
+        "related": [
+          "invisible",
+          "sogo",
+          "firefly",
+          "civet"
+        ]
+      }
+    },
+    {
+      "id": "brand-global",
+      "name": "全球云",
+      "slug": "global",
+      "type": "AirportBrand",
+      "aliases": [
+        "全球云机场",
+        "GC"
+      ],
+      "relations": {
+        "plans": [
+          "global-plan-135",
+          "global-plan-136",
+          "global-plan-137",
+          "global-plan-138",
+          "global-plan-139",
+          "global-plan-140",
+          "global-plan-141",
+          "global-plan-142",
+          "global-plan-143"
+        ],
+        "protocols": [
+          "Trojan",
+          "Shadowsocks"
+        ],
+        "lines": [
+          "IPLC",
+          "IEPL 中转"
+        ],
+        "clients": [
+          "self"
+        ],
+        "related": [
+          "invisible",
+          "shanyue",
+          "sogo",
+          "shandianshu"
+        ]
+      }
+    },
+    {
+      "id": "brand-shandianshu",
+      "name": "闪电鼠",
+      "slug": "shandianshu",
+      "type": "AirportBrand",
+      "aliases": [
+        "闪电鼠机场",
+        "SDS"
+      ],
+      "relations": {
+        "plans": [],
+        "protocols": [
+          "VLESS"
+        ],
+        "lines": [
+          "IEPL"
+        ],
+        "clients": [
+          "clash-verge-rev",
+          "self"
+        ],
+        "related": [
+          "dalao",
+          "yunjiexian",
+          "liulian",
+          "huanqiuti"
+        ]
+      }
+    },
+    {
+      "id": "brand-yunjiexian",
+      "name": "云界线",
+      "slug": "yunjiexian",
+      "type": "AirportBrand",
+      "aliases": [
+        "云界",
+        "YJX"
+      ],
+      "relations": {
+        "plans": [],
+        "protocols": [
+          "VLESS"
+        ],
+        "lines": [
+          "IEPL"
+        ],
+        "clients": [
+          "clash-verge-rev",
+          "self"
+        ],
+        "related": [
+          "dalao",
+          "shandianshu",
+          "liulian",
+          "huanqiuti"
+        ]
+      }
+    },
+    {
+      "id": "brand-liulian",
+      "name": "榴莲云",
+      "slug": "liulian",
+      "type": "AirportBrand",
+      "aliases": [
+        "榴莲",
+        "Durian Cloud"
+      ],
+      "relations": {
+        "plans": [],
+        "protocols": [
+          "未统一提供"
+        ],
+        "lines": [
+          "IEPL"
+        ],
+        "clients": [
+          "clash-verge-rev",
+          "self"
+        ],
+        "related": [
+          "dalao",
+          "shandianshu",
+          "yunjiexian",
+          "huanqiuti"
+        ]
+      }
+    },
+    {
+      "id": "brand-shenxing",
+      "name": "神行加速",
+      "slug": "shenxing",
+      "type": "AirportBrand",
+      "aliases": [
+        "神行",
+        "Shenxing"
+      ],
+      "relations": {
+        "plans": [],
+        "protocols": [
+          "VLESS"
+        ],
+        "lines": [
+          "IEPL"
+        ],
+        "clients": [
+          "clash-verge-rev",
+          "self"
+        ],
+        "related": [
+          "dalao",
+          "shandianshu",
+          "guangnianti",
+          "jilian"
+        ]
+      }
+    },
+    {
+      "id": "brand-huanqiuti",
+      "name": "环球梯",
+      "slug": "huanqiuti",
+      "type": "AirportBrand",
+      "aliases": [
+        "环球",
+        "HQT"
+      ],
+      "relations": {
+        "plans": [],
+        "protocols": [
+          "VLESS"
+        ],
+        "lines": [
+          "IEPL"
+        ],
+        "clients": [
+          "clash-verge-rev",
+          "self"
+        ],
+        "related": [
+          "dalao",
+          "shandianshu",
+          "yunjiexian",
+          "liulian"
+        ]
+      }
+    },
+    {
+      "id": "brand-tiziyun",
+      "name": "梯子云",
+      "slug": "tiziyun",
+      "type": "AirportBrand",
+      "aliases": [
+        "梯子云机场",
+        "Tiziyun"
+      ],
+      "relations": {
+        "plans": [],
+        "protocols": [
+          "VLESS"
+        ],
+        "lines": [
+          "IEPL"
+        ],
+        "clients": [
+          "clash-verge-rev",
+          "self"
+        ],
+        "related": [
+          "guangnianti",
+          "jilian",
+          "kexin",
+          "sujie"
+        ]
+      }
+    },
+    {
+      "id": "brand-lingdong",
+      "name": "灵动云",
+      "slug": "lingdong",
+      "type": "AirportBrand",
+      "aliases": [
+        "灵动",
+        "Lingdong"
+      ],
+      "relations": {
+        "plans": [
+          "lingdong-plan-144",
+          "lingdong-plan-145",
+          "lingdong-plan-146",
+          "lingdong-plan-147",
+          "lingdong-plan-148",
+          "lingdong-plan-149",
+          "lingdong-plan-150",
+          "lingdong-plan-151",
+          "lingdong-plan-152",
+          "lingdong-plan-153",
+          "lingdong-plan-154",
+          "lingdong-plan-155",
+          "lingdong-plan-156",
+          "lingdong-plan-157",
+          "lingdong-plan-158",
+          "lingdong-plan-159",
+          "lingdong-plan-160",
+          "lingdong-plan-161",
+          "lingdong-plan-162",
+          "lingdong-plan-163",
+          "lingdong-plan-164",
+          "lingdong-plan-165",
+          "lingdong-plan-166",
+          "lingdong-plan-167",
+          "lingdong-plan-168",
+          "lingdong-plan-169",
+          "lingdong-plan-170",
+          "lingdong-plan-171",
+          "lingdong-plan-172"
+        ],
+        "protocols": [
+          "VLESS",
+          "Trojan（站点文案混提）"
+        ],
+        "lines": [
+          "IEPL"
+        ],
+        "clients": [],
+        "related": [
+          "wavenet",
+          "edgenova",
+          "guangsu"
+        ]
+      }
+    },
+    {
+      "id": "brand-wavenet",
+      "name": "浪网",
+      "slug": "wavenet",
+      "type": "AirportBrand",
+      "aliases": [
+        "浪网机场",
+        "WaveNet"
+      ],
+      "relations": {
+        "plans": [
+          "wavenet-plan-173",
+          "wavenet-plan-174",
+          "wavenet-plan-175",
+          "wavenet-plan-176",
+          "wavenet-plan-177",
+          "wavenet-plan-178",
+          "wavenet-plan-179",
+          "wavenet-plan-180",
+          "wavenet-plan-181",
+          "wavenet-plan-182",
+          "wavenet-plan-183",
+          "wavenet-plan-184",
+          "wavenet-plan-185",
+          "wavenet-plan-186",
+          "wavenet-plan-187",
+          "wavenet-plan-188",
+          "wavenet-plan-189",
+          "wavenet-plan-190",
+          "wavenet-plan-191",
+          "wavenet-plan-192",
+          "wavenet-plan-193",
+          "wavenet-plan-194",
+          "wavenet-plan-195",
+          "wavenet-plan-196",
+          "wavenet-plan-197",
+          "wavenet-plan-198",
+          "wavenet-plan-199",
+          "wavenet-plan-200",
+          "wavenet-plan-201"
+        ],
+        "protocols": [
+          "未标注"
+        ],
+        "lines": [
+          "IEPL"
+        ],
+        "clients": [],
+        "related": [
+          "lingdong",
+          "edgenova",
+          "guangsu"
+        ]
+      }
+    },
+    {
+      "id": "brand-edgenova",
+      "name": "边缘节点 EdgeNova",
+      "slug": "edgenova",
+      "type": "AirportBrand",
+      "aliases": [
+        "EdgeNova",
+        "边缘节点"
+      ],
+      "relations": {
+        "plans": [
+          "edgenova-plan-202",
+          "edgenova-plan-203",
+          "edgenova-plan-204",
+          "edgenova-plan-205",
+          "edgenova-plan-206",
+          "edgenova-plan-207",
+          "edgenova-plan-208",
+          "edgenova-plan-209",
+          "edgenova-plan-210",
+          "edgenova-plan-211",
+          "edgenova-plan-212",
+          "edgenova-plan-213",
+          "edgenova-plan-214",
+          "edgenova-plan-215",
+          "edgenova-plan-216",
+          "edgenova-plan-217",
+          "edgenova-plan-218",
+          "edgenova-plan-219"
+        ],
+        "protocols": [
+          "未标注"
+        ],
+        "lines": [
+          "高速直连",
+          "IPLC",
+          "多线路自动分配"
+        ],
+        "clients": [],
+        "related": [
+          "lingdong",
+          "wavenet",
+          "guangsu"
+        ]
+      }
+    }
+  ],
+  "clients": [
+    {
+      "id": "client-clash-verge-rev",
+      "name": "Clash Verge Rev",
+      "slug": "clash-verge-rev",
+      "type": "Client",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "kernel": "Mihomo",
+      "subscriptions": [
+        "Clash YAML",
+        "Base64 订阅（经转换）"
+      ],
+      "protocols": [
+        "Shadowsocks",
+        "VMess",
+        "VLESS",
+        "Trojan",
+        "Hysteria 2",
+        "TUIC"
+      ]
+    },
+    {
+      "id": "client-v2rayn",
+      "name": "v2rayN",
+      "slug": "v2rayn",
+      "type": "Client",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "kernel": "Xray / sing-box 等",
+      "subscriptions": [
+        "Base64 订阅",
+        "V2RayN 分享链接",
+        "Clash YAML（部分版本/转换）"
+      ],
+      "protocols": [
+        "VMess",
+        "VLESS",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2"
+      ]
+    },
+    {
+      "id": "client-flclash",
+      "name": "FlClash",
+      "slug": "flclash",
+      "type": "Client",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android"
+      ],
+      "kernel": "Mihomo",
+      "subscriptions": [
+        "Clash YAML"
+      ],
+      "protocols": [
+        "Shadowsocks",
+        "VMess",
+        "VLESS",
+        "Trojan",
+        "Hysteria 2"
+      ]
+    },
+    {
+      "id": "client-clash-nyanpasu",
+      "name": "Clash Nyanpasu",
+      "slug": "clash-nyanpasu",
+      "type": "Client",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "kernel": "Mihomo / 多内核",
+      "subscriptions": [
+        "Clash YAML"
+      ],
+      "protocols": [
+        "Shadowsocks",
+        "VMess",
+        "VLESS",
+        "Trojan"
+      ]
+    },
+    {
+      "id": "client-hiddify",
+      "name": "Hiddify",
+      "slug": "hiddify",
+      "type": "Client",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android",
+        "iOS"
+      ],
+      "kernel": "sing-box",
+      "subscriptions": [
+        "Hiddify 订阅",
+        "sing-box JSON",
+        "部分通用链接"
+      ],
+      "protocols": [
+        "VLESS",
+        "VMess",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2"
+      ]
+    },
+    {
+      "id": "client-karing",
+      "name": "Karing",
+      "slug": "karing",
+      "type": "Client",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android",
+        "iOS"
+      ],
+      "kernel": "sing-box",
+      "subscriptions": [
+        "Karing 订阅",
+        "sing-box JSON",
+        "通用链接"
+      ],
+      "protocols": [
+        "VLESS",
+        "VMess",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2"
+      ]
+    },
+    {
+      "id": "client-clash-mi",
+      "name": "Clash Mi",
+      "slug": "clash-mi",
+      "type": "Client",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android",
+        "iOS"
+      ],
+      "kernel": "Mihomo",
+      "subscriptions": [
+        "Clash YAML"
+      ],
+      "protocols": [
+        "Shadowsocks",
+        "VMess",
+        "VLESS",
+        "Trojan",
+        "Hysteria 2"
+      ]
+    },
+    {
+      "id": "client-mihomo-party",
+      "name": "Mihomo Party",
+      "slug": "mihomo-party",
+      "type": "Client",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "kernel": "Mihomo",
+      "subscriptions": [
+        "Clash YAML"
+      ],
+      "protocols": [
+        "Shadowsocks",
+        "VMess",
+        "VLESS",
+        "Trojan",
+        "Hysteria 2"
+      ]
+    },
+    {
+      "id": "client-v2rayng",
+      "name": "v2rayNG",
+      "slug": "v2rayng",
+      "type": "Client",
+      "platforms": [
+        "Android"
+      ],
+      "kernel": "Xray",
+      "subscriptions": [
+        "Base64 订阅",
+        "分享链接"
+      ],
+      "protocols": [
+        "VMess",
+        "VLESS",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2（版本相关）"
+      ]
+    },
+    {
+      "id": "client-clash-meta-for-android",
+      "name": "Clash Meta for Android",
+      "slug": "clash-meta-for-android",
+      "type": "Client",
+      "platforms": [
+        "Android"
+      ],
+      "kernel": "Mihomo",
+      "subscriptions": [
+        "Clash YAML"
+      ],
+      "protocols": [
+        "Shadowsocks",
+        "VMess",
+        "VLESS",
+        "Trojan",
+        "Hysteria 2"
+      ]
+    },
+    {
+      "id": "client-nekobox",
+      "name": "NekoBox for Android",
+      "slug": "nekobox",
+      "type": "Client",
+      "platforms": [
+        "Android"
+      ],
+      "kernel": "sing-box",
+      "subscriptions": [
+        "sing-box JSON",
+        "分享链接"
+      ],
+      "protocols": [
+        "VLESS",
+        "VMess",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2"
+      ]
+    },
+    {
+      "id": "client-sing-box",
+      "name": "sing-box",
+      "slug": "sing-box",
+      "type": "Client",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android",
+        "iOS"
+      ],
+      "kernel": "sing-box",
+      "subscriptions": [
+        "sing-box JSON",
+        "远程配置"
+      ],
+      "protocols": [
+        "VLESS",
+        "VMess",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2",
+        "TUIC"
+      ]
+    },
+    {
+      "id": "client-shadowrocket",
+      "name": "Shadowrocket",
+      "slug": "shadowrocket",
+      "type": "Client",
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "kernel": "自有",
+      "subscriptions": [
+        "Clash YAML（部分兼容）",
+        "Base64 订阅",
+        "分享链接"
+      ],
+      "protocols": [
+        "Shadowsocks",
+        "VMess",
+        "VLESS",
+        "Trojan",
+        "Hysteria 2（版本相关）"
+      ]
+    },
+    {
+      "id": "client-stash",
+      "name": "Stash",
+      "slug": "stash",
+      "type": "Client",
+      "platforms": [
+        "iOS",
+        "iPadOS",
+        "macOS"
+      ],
+      "kernel": "Clash 风格",
+      "subscriptions": [
+        "Clash YAML",
+        "Stash 覆写"
+      ],
+      "protocols": [
+        "Shadowsocks",
+        "VMess",
+        "VLESS",
+        "Trojan",
+        "Hysteria 2（版本相关）"
+      ]
+    },
+    {
+      "id": "client-quantumult-x",
+      "name": "Quantumult X",
+      "slug": "quantumult-x",
+      "type": "Client",
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "kernel": "自有",
+      "subscriptions": [
+        "QX 配置",
+        "Base64 订阅",
+        "分享链接"
+      ],
+      "protocols": [
+        "Shadowsocks",
+        "VMess",
+        "VLESS",
+        "Trojan",
+        "Hysteria 2（版本相关）"
+      ]
+    },
+    {
+      "id": "client-surge",
+      "name": "Surge 5 / Surge Mac",
+      "slug": "surge",
+      "type": "Client",
+      "platforms": [
+        "iOS",
+        "iPadOS",
+        "macOS"
+      ],
+      "kernel": "自有",
+      "subscriptions": [
+        "Surge 配置",
+        "托管配置"
+      ],
+      "protocols": [
+        "Shadowsocks",
+        "VMess",
+        "Trojan",
+        "Hysteria 2（模块相关）"
+      ]
+    },
+    {
+      "id": "client-streisand",
+      "name": "Streisand",
+      "slug": "streisand",
+      "type": "Client",
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "kernel": "自有",
+      "subscriptions": [
+        "分享链接",
+        "Base64 订阅"
+      ],
+      "protocols": [
+        "VLESS",
+        "VMess",
+        "Trojan",
+        "Hysteria"
+      ]
+    },
+    {
+      "id": "client-potatso",
+      "name": "Potatso",
+      "slug": "potatso",
+      "type": "Client",
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "kernel": "自有",
+      "subscriptions": [
+        "分享链接",
+        "部分订阅"
+      ],
+      "protocols": [
+        "Shadowsocks",
+        "SSR",
+        "SOCKS",
+        "HTTP(S)"
+      ]
+    },
+    {
+      "id": "client-oneclick",
+      "name": "OneClick",
+      "slug": "oneclick",
+      "type": "Client",
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "kernel": "自有",
+      "subscriptions": [
+        "订阅链接"
+      ],
+      "protocols": [
+        "VMess",
+        "Shadowsocks",
+        "Trojan"
+      ]
+    },
+    {
+      "id": "client-v2raya",
+      "name": "v2rayA",
+      "slug": "v2raya",
+      "type": "Client",
+      "platforms": [
+        "Linux",
+        "OpenWrt"
+      ],
+      "kernel": "Xray / v2ray",
+      "subscriptions": [
+        "Base64 订阅",
+        "分享链接"
+      ],
+      "protocols": [
+        "VMess",
+        "VLESS",
+        "Trojan",
+        "Shadowsocks"
+      ]
+    },
+    {
+      "id": "client-openclash",
+      "name": "OpenClash",
+      "slug": "openclash",
+      "type": "Client",
+      "platforms": [
+        "OpenWrt"
+      ],
+      "kernel": "Mihomo / Clash",
+      "subscriptions": [
+        "Clash YAML"
+      ],
+      "protocols": [
+        "Shadowsocks",
+        "VMess",
+        "VLESS",
+        "Trojan",
+        "Hysteria 2"
+      ]
+    },
+    {
+      "id": "client-passwall2",
+      "name": "PassWall2",
+      "slug": "passwall2",
+      "type": "Client",
+      "platforms": [
+        "OpenWrt"
+      ],
+      "kernel": "Xray / sing-box 等",
+      "subscriptions": [
+        "Base64 订阅",
+        "分享链接"
+      ],
+      "protocols": [
+        "VMess",
+        "VLESS",
+        "Trojan",
+        "Shadowsocks"
+      ]
+    },
+    {
+      "id": "client-nikki",
+      "name": "Nikki",
+      "slug": "nikki",
+      "type": "Client",
+      "platforms": [
+        "OpenWrt"
+      ],
+      "kernel": "Mihomo",
+      "subscriptions": [
+        "Clash YAML"
+      ],
+      "protocols": [
+        "Shadowsocks",
+        "VMess",
+        "VLESS",
+        "Trojan",
+        "Hysteria 2"
+      ]
+    },
+    {
+      "id": "client-homeproxy",
+      "name": "HomeProxy",
+      "slug": "homeproxy",
+      "type": "Client",
+      "platforms": [
+        "OpenWrt"
+      ],
+      "kernel": "sing-box",
+      "subscriptions": [
+        "sing-box JSON",
+        "通用链接"
+      ],
+      "protocols": [
+        "VLESS",
+        "VMess",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2"
+      ]
+    }
+  ]
+}
